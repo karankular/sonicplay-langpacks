@@ -367,6 +367,10 @@
     "output_internal_dac": "Interner DAC",
     "output_usb_dac": "USB-DAC",
     "output_wired_headphones": "Kabelkopfhörer (3,5 mm)",
+    "pcm_to_dsd_trial_before": "%1$d Tage kostenlos ab der ersten Wahl einer Rate, danach für Unterstützer (beliebiger Betrag).",
+    "pcm_to_dsd_trial_ended": "Die kostenlosen Tage sind vorbei. PCM zu DSD gibt es jetzt für alle, die SonicPlay unterstützt haben, mit beliebigem Betrag.",
+    "pcm_to_dsd_trial_left_one": "Noch %1$d Tag kostenlos, danach für Unterstützer (beliebiger Betrag).",
+    "pcm_to_dsd_trial_left_other": "Noch %1$d Tage kostenlos, danach für Unterstützer (beliebiger Betrag).",
     "pd_close_search": "Suche schließen",
     "pd_empty": "Diese Playlist ist leer",
     "pd_export_playlist": "Playlist exportieren",
@@ -950,6 +954,7 @@
     "support_pending": "Dein Kauf steht noch aus. Die Extras werden freigeschaltet, sobald die Zahlung abgeschlossen ist.",
     "support_perk_badge": "Unterstützer-Abzeichen",
     "support_perk_beta": "Früher Zugriff auf Beta-Versionen",
+    "support_perk_pcm_to_dsd": "PCM zu DSD für deinen USB-DAC (beliebiger Betrag)",
     "support_perk_servers": "Musik von PC, NAS oder Medienserver (jeder Betrag)",
     "support_perk_themes": "5 exklusive Farbthemen",
     "support_price_unavailable": "Nicht verfügbar",
@@ -1081,5 +1086,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 58
+  "version": 59
 }

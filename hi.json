@@ -367,6 +367,10 @@
     "output_internal_dac": "अंदरूनी DAC",
     "output_usb_dac": "USB DAC",
     "output_wired_headphones": "तार वाले हेडफ़ोन (3.5 मिमी)",
+    "pcm_to_dsd_trial_before": "पहली बार रेट चुनने से %1$d दिन तक मुफ़्त, उसके बाद सपोर्टर्स के लिए (कोई भी राशि)।",
+    "pcm_to_dsd_trial_ended": "मुफ़्त दिन खत्म हो गए। अब PCM से DSD उन सभी के लिए है जिन्होंने SonicPlay को किसी भी राशि से सपोर्ट किया है।",
+    "pcm_to_dsd_trial_left_one": "%1$d दिन और मुफ़्त, उसके बाद सपोर्टर्स के लिए (कोई भी राशि)।",
+    "pcm_to_dsd_trial_left_other": "%1$d दिन और मुफ़्त, उसके बाद सपोर्टर्स के लिए (कोई भी राशि)।",
     "pd_close_search": "खोज बंद करें",
     "pd_empty": "यह प्लेलिस्ट खाली है",
     "pd_export_playlist": "प्लेलिस्ट एक्सपोर्ट करें",
@@ -950,6 +954,7 @@
     "support_pending": "आपकी ख़रीदारी लंबित है। भुगतान पूरा होते ही एक्स्ट्रा अनलॉक हो जाएँगे।",
     "support_perk_badge": "सपोर्टर बैज",
     "support_perk_beta": "बीटा बिल्ड तक जल्दी पहुँच",
+    "support_perk_pcm_to_dsd": "आपके USB DAC के लिए PCM से DSD (कोई भी राशि)",
     "support_perk_servers": "अपने PC, NAS या मीडिया सर्वर से सुनें (कोई भी रकम)",
     "support_perk_themes": "5 विशेष रंग थीम",
     "support_price_unavailable": "उपलब्ध नहीं",
@@ -1081,5 +1086,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 57
+  "version": 58
 }

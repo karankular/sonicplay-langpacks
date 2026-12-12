@@ -367,6 +367,10 @@
     "output_internal_dac": "DAC internal",
     "output_usb_dac": "DAC USB",
     "output_wired_headphones": "Headphone kabel (3,5 mm)",
+    "pcm_to_dsd_trial_before": "Gratis %1$d hari sejak pertama kali Anda memilih rate, lalu untuk pendukung (jumlah berapa pun).",
+    "pcm_to_dsd_trial_ended": "Masa gratis sudah berakhir. PCM ke DSD kini untuk siapa pun yang telah mendukung SonicPlay, dengan jumlah berapa pun.",
+    "pcm_to_dsd_trial_left_one": "Gratis %1$d hari lagi, lalu untuk pendukung (jumlah berapa pun).",
+    "pcm_to_dsd_trial_left_other": "Gratis %1$d hari lagi, lalu untuk pendukung (jumlah berapa pun).",
     "pd_close_search": "Tutup pencarian",
     "pd_empty": "Playlist ini kosong",
     "pd_export_playlist": "Ekspor playlist",
@@ -950,6 +954,7 @@
     "support_pending": "Pembelian Anda tertunda. Ekstra akan terbuka setelah pembayaran selesai.",
     "support_perk_badge": "Lencana pendukung",
     "support_perk_beta": "Akses awal ke versi beta",
+    "support_perk_pcm_to_dsd": "PCM ke DSD untuk DAC USB Anda (jumlah berapa pun)",
     "support_perk_servers": "Putar dari PC, NAS, atau server media (jumlah berapa pun)",
     "support_perk_themes": "5 tema warna eksklusif",
     "support_price_unavailable": "Tidak tersedia",
@@ -1081,5 +1086,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 57
+  "version": 58
 }

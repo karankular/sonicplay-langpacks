@@ -367,6 +367,10 @@
     "output_internal_dac": "内置 DAC",
     "output_usb_dac": "USB DAC",
     "output_wired_headphones": "有线耳机（3.5mm）",
+    "pcm_to_dsd_trial_before": "从第一次选择速率起免费 %1$d 天，之后仅限支持者（金额不限）。",
+    "pcm_to_dsd_trial_ended": "免费期已结束。PCM 转 DSD 现在仅限支持过 SonicPlay 的用户使用（金额不限）。",
+    "pcm_to_dsd_trial_left_one": "还可免费使用 %1$d 天，之后仅限支持者（金额不限）。",
+    "pcm_to_dsd_trial_left_other": "还可免费使用 %1$d 天，之后仅限支持者（金额不限）。",
     "pd_close_search": "关闭搜索",
     "pd_empty": "此播放列表为空",
     "pd_export_playlist": "导出播放列表",
@@ -950,6 +954,7 @@
     "support_pending": "您的购买正在处理中。付款完成后，额外权益将自动解锁。",
     "support_perk_badge": "支持者徽章",
     "support_perk_beta": "抢先体验测试版",
+    "support_perk_pcm_to_dsd": "为你的 USB DAC 提供 PCM 转 DSD（金额不限）",
     "support_perk_servers": "从电脑、NAS 或媒体服务器播放（任意金额）",
     "support_perk_themes": "5 款专属配色主题",
     "support_price_unavailable": "暂不可用",
@@ -1081,5 +1086,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 48
+  "version": 49
 }

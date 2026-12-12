@@ -367,6 +367,10 @@
     "output_internal_dac": "内蔵 DAC",
     "output_usb_dac": "USB DAC",
     "output_wired_headphones": "有線ヘッドホン（3.5 mm）",
+    "pcm_to_dsd_trial_before": "初めてレートを選んでから%1$d日間無料、その後はサポーター向けです（金額は自由）。",
+    "pcm_to_dsd_trial_ended": "無料期間が終了しました。PCMからDSDへの変換は、金額を問わずSonicPlayをサポートした方が使えます。",
+    "pcm_to_dsd_trial_left_one": "あと%1$d日無料、その後はサポーター向けです（金額は自由）。",
+    "pcm_to_dsd_trial_left_other": "あと%1$d日無料、その後はサポーター向けです（金額は自由）。",
     "pd_close_search": "検索を閉じる",
     "pd_empty": "このプレイリストは空です",
     "pd_export_playlist": "プレイリストを書き出す",
@@ -950,6 +954,7 @@
     "support_pending": "購入は保留中です。支払いが完了すると特典が解放されます。",
     "support_perk_badge": "サポーターバッジ",
     "support_perk_beta": "ベータ版への早期アクセス",
+    "support_perk_pcm_to_dsd": "USB DAC向けのPCMからDSDへの変換（金額は自由）",
     "support_perk_servers": "PC・NAS・メディアサーバーから再生（金額を問わず）",
     "support_perk_themes": "限定カラーテーマ 5 種",
     "support_price_unavailable": "利用できません",
@@ -1081,5 +1086,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 57
+  "version": 58
 }

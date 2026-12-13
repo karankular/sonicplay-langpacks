@@ -878,6 +878,9 @@
     "settings_use_system_spatializer_compatible_surround": "समर्थित हेडफ़ोन पर संगत (सराउंड) सामग्री के लिए सिस्टम स्पेशियलाइज़र का उपयोग करता है।",
     "settings_version_whats_new": "%1$s — नया क्या है देखने के लिए टैप करें",
     "settings_vibrate_lightly_tapping_song": "गाने पर टैप करने पर हल्का कंपन",
+    "settings_volume_bar": "वॉल्यूम बार",
+    "settings_volume_bar_desc": "Now Playing पर वॉल्यूम स्लाइडर दिखाएँ। यह वही वॉल्यूम बदलता है जो वॉल्यूम बटन बदलते हैं, USB DAC का अपना वॉल्यूम भी।",
+    "settings_volume_bar_unavailable": "Retro Deck का अपना Now Playing है, इसलिए उसके चालू रहते बार नहीं दिखती।",
     "settings_wi_fi_sync": "वाई-फ़ाई सिंक",
     "settings_wifi_start_failed": "शुरू नहीं हो सका। देख लें कि आप Wi-Fi से जुड़े हैं।",
     "settings_youtube_intro": "किसी सार्वजनिक YouTube या YouTube Music प्लेलिस्ट को उसके गानों को आपकी लाइब्रेरी में पहले से मौजूद गानों से मिलाकर इंपोर्ट करें। कुछ भी डाउनलोड नहीं होता।",
@@ -1065,6 +1068,10 @@
     "update_downloaded_title": "अपडेट डाउनलोड हो गया",
     "update_now": "अभी अपडेट करें",
     "update_restart_now": "अभी दोबारा शुरू करें",
+    "volume_bar_label": "वॉल्यूम",
+    "volume_bar_lower": "वॉल्यूम कम करें",
+    "volume_bar_on_dac": "वॉल्यूम आपके DAC पर सेट होता है",
+    "volume_bar_raise": "वॉल्यूम बढ़ाएँ",
     "volume_key_action_next": "अगला गाना",
     "volume_key_action_nothing": "कुछ न करें",
     "volume_key_action_previous": "पिछला गाना",
@@ -1086,5 +1093,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 58
+  "version": 59
 }

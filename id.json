@@ -878,6 +878,9 @@
     "settings_use_system_spatializer_compatible_surround": "Gunakan spatializer sistem untuk konten yang kompatibel (surround) pada headphone yang didukung.",
     "settings_version_whats_new": "%1$s — ketuk untuk melihat yang baru",
     "settings_vibrate_lightly_tapping_song": "Bergetar halus saat Anda mengetuk sebuah lagu",
+    "settings_volume_bar": "Bilah volume",
+    "settings_volume_bar_desc": "Tampilkan penggeser volume di layar Sedang Diputar. Penggeser ini mengatur volume yang sama dengan tombol volume, termasuk volume DAC USB itu sendiri.",
+    "settings_volume_bar_unavailable": "Retro Deck punya layar Sedang Diputar sendiri, jadi bilah ini tidak ditampilkan selama Retro Deck aktif.",
     "settings_wi_fi_sync": "Sinkronisasi Wi-Fi",
     "settings_wifi_start_failed": "Gagal memulai. Pastikan Anda terhubung ke Wi-Fi.",
     "settings_youtube_intro": "Impor playlist publik YouTube atau YouTube Music dengan mencocokkan lagunya ke lagu yang sudah ada di pustaka Anda. Tidak ada yang diunduh.",
@@ -1065,6 +1068,10 @@
     "update_downloaded_title": "Pembaruan Terunduh",
     "update_now": "Perbarui Sekarang",
     "update_restart_now": "Mulai Ulang",
+    "volume_bar_label": "Volume",
+    "volume_bar_lower": "Kecilkan volume",
+    "volume_bar_on_dac": "Volume diatur di DAC Anda",
+    "volume_bar_raise": "Besarkan volume",
     "volume_key_action_next": "Lagu berikutnya",
     "volume_key_action_nothing": "Tidak melakukan apa pun",
     "volume_key_action_previous": "Lagu sebelumnya",
@@ -1086,5 +1093,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 58
+  "version": 59
 }

@@ -878,6 +878,9 @@
     "settings_use_system_spatializer_compatible_surround": "在支持的耳机上，为兼容的（环绕声）内容使用系统空间音频处理。",
     "settings_version_whats_new": "%1$s — 点按查看新变化",
     "settings_vibrate_lightly_tapping_song": "点按歌曲时轻微震动",
+    "settings_volume_bar": "音量条",
+    "settings_volume_bar_desc": "在正在播放界面显示音量滑块。它调节的音量与音量键相同，也包括 USB DAC 自身的音量。",
+    "settings_volume_bar_unavailable": "Retro Deck 有自己的正在播放界面，开启时不显示音量条。",
     "settings_wi_fi_sync": "Wi-Fi 同步",
     "settings_wifi_start_failed": "启动失败，请确认已连接 Wi-Fi。",
     "settings_youtube_intro": "通过将曲目与您曲库中已有的歌曲进行匹配，导入公开的 YouTube 或 YouTube Music 播放列表。不会下载任何内容。",
@@ -1065,6 +1068,10 @@
     "update_downloaded_title": "更新已下载",
     "update_now": "立即更新",
     "update_restart_now": "立即重启",
+    "volume_bar_label": "音量",
+    "volume_bar_lower": "降低音量",
+    "volume_bar_on_dac": "音量在 DAC 上设置",
+    "volume_bar_raise": "提高音量",
     "volume_key_action_next": "下一首",
     "volume_key_action_nothing": "无操作",
     "volume_key_action_previous": "上一首",
@@ -1086,5 +1093,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 49
+  "version": 50
 }

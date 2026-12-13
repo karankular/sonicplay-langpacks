@@ -878,6 +878,9 @@
     "settings_use_system_spatializer_compatible_surround": "Nutzt den System-Spatializer für kompatible (Surround-)Inhalte auf unterstützten Kopfhörern.",
     "settings_version_whats_new": "%1$s – tippen für Neuigkeiten",
     "settings_vibrate_lightly_tapping_song": "Vibriert leicht, wenn du einen Titel antippst",
+    "settings_volume_bar": "Lautstärkeleiste",
+    "settings_volume_bar_desc": "Zeigt einen Lautstärkeregler auf dem Wiedergabebildschirm. Er regelt dieselbe Lautstärke wie die Lautstärketasten, auch die eigene Lautstärke eines USB-DACs.",
+    "settings_volume_bar_unavailable": "Retro Deck hat einen eigenen Wiedergabebildschirm, daher wird die Leiste dort nicht angezeigt.",
     "settings_wi_fi_sync": "WLAN-Sync",
     "settings_wifi_start_failed": "Start fehlgeschlagen. Stelle sicher, dass du mit dem WLAN verbunden bist.",
     "settings_youtube_intro": "Importiere eine öffentliche YouTube- oder YouTube-Music-Playlist, indem ihre Titel mit Songs abgeglichen werden, die bereits in deiner Mediathek sind. Es wird nichts heruntergeladen.",
@@ -1065,6 +1068,10 @@
     "update_downloaded_title": "Update heruntergeladen",
     "update_now": "Jetzt aktualisieren",
     "update_restart_now": "Jetzt neu starten",
+    "volume_bar_label": "Lautstärke",
+    "volume_bar_lower": "Leiser",
+    "volume_bar_on_dac": "Die Lautstärke wird am DAC eingestellt",
+    "volume_bar_raise": "Lauter",
     "volume_key_action_next": "Nächster Titel",
     "volume_key_action_nothing": "Nichts tun",
     "volume_key_action_previous": "Vorheriger Titel",
@@ -1086,5 +1093,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 59
+  "version": 60
 }

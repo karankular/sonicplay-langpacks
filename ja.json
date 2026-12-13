@@ -878,6 +878,9 @@
     "settings_use_system_spatializer_compatible_surround": "対応ヘッドホンで、対応する（サラウンド）コンテンツにシステムの空間オーディオを使用します。",
     "settings_version_whats_new": "%1$s — タップして新着情報を見る",
     "settings_vibrate_lightly_tapping_song": "曲をタップしたときに軽く振動します",
+    "settings_volume_bar": "音量バー",
+    "settings_volume_bar_desc": "再生画面に音量スライダーを表示します。音量ボタンと同じ音量を調整し、USB DACの本体音量にも対応します。",
+    "settings_volume_bar_unavailable": "Retro Deckには専用の再生画面があるため、オンの間はバーは表示されません。",
     "settings_wi_fi_sync": "Wi-Fi 同期",
     "settings_wifi_start_failed": "開始できませんでした。Wi-Fi に接続されているか確認してください。",
     "settings_youtube_intro": "YouTube または YouTube Music の公開プレイリストを、すでにライブラリにある曲と照合して取り込みます。ダウンロードは行いません。",
@@ -1065,6 +1068,10 @@
     "update_downloaded_title": "更新をダウンロードしました",
     "update_now": "今すぐ更新",
     "update_restart_now": "今すぐ再起動",
+    "volume_bar_label": "音量",
+    "volume_bar_lower": "音量を下げる",
+    "volume_bar_on_dac": "音量はDAC側で設定されます",
+    "volume_bar_raise": "音量を上げる",
     "volume_key_action_next": "次の曲",
     "volume_key_action_nothing": "何もしない",
     "volume_key_action_previous": "前の曲",
@@ -1086,5 +1093,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 58
+  "version": 59
 }

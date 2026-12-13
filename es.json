@@ -878,6 +878,9 @@
     "settings_use_system_spatializer_compatible_surround": "Usa el espacializador del sistema para contenido compatible (envolvente) en auriculares admitidos.",
     "settings_version_whats_new": "%1$s — toca para ver las novedades",
     "settings_vibrate_lightly_tapping_song": "Vibra suavemente al tocar una canción",
+    "settings_volume_bar": "Barra de volumen",
+    "settings_volume_bar_desc": "Muestra un control de volumen en la pantalla de reproducción. Ajusta el mismo volumen que los botones de volumen, incluido el volumen propio de un DAC USB.",
+    "settings_volume_bar_unavailable": "Retro Deck tiene su propia pantalla de reproducción, así que la barra no se muestra mientras está activado.",
     "settings_wi_fi_sync": "Sincronización Wi-Fi",
     "settings_wifi_start_failed": "No se pudo iniciar. Comprueba que estás conectado al wifi.",
     "settings_youtube_intro": "Importa una lista pública de YouTube o YouTube Music emparejando sus pistas con canciones que ya tienes en tu biblioteca. No se descarga nada.",
@@ -1065,6 +1068,10 @@
     "update_downloaded_title": "Actualización descargada",
     "update_now": "Actualizar ahora",
     "update_restart_now": "Reiniciar ahora",
+    "volume_bar_label": "Volumen",
+    "volume_bar_lower": "Bajar volumen",
+    "volume_bar_on_dac": "El volumen se ajusta en tu DAC",
+    "volume_bar_raise": "Subir volumen",
     "volume_key_action_next": "Canción siguiente",
     "volume_key_action_nothing": "No hacer nada",
     "volume_key_action_previous": "Canción anterior",
@@ -1086,5 +1093,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 58
+  "version": 59
 }

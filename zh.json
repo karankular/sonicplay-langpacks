@@ -490,6 +490,9 @@
     "search_mode_artist_summary": "艺术家队列——播放该歌曲后，将该艺术家的歌曲加入队列",
     "search_mode_flat": "以单一列表显示匹配的歌曲",
     "search_mode_grouped": "最佳结果、歌曲、艺术家和专辑分区显示",
+    "search_mode_results": "搜索结果",
+    "search_mode_results_desc": "立即播放所点按的歌曲，然后按显示顺序播放搜索到的其他歌曲。",
+    "search_mode_results_summary": "搜索结果——播放该歌曲后，继续播放其他搜索结果",
     "search_mode_shuffle": "随机全部",
     "search_mode_shuffle_desc": "立即播放所点按的歌曲，然后以随机顺序将整个曲库加入队列。",
     "search_mode_shuffle_summary": "随机全部——播放该歌曲后，将整个曲库随机排入队列",
@@ -1093,5 +1096,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 50
+  "version": 51
 }

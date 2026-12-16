@@ -490,6 +490,9 @@
     "search_mode_artist_summary": "アーティストをキューへ — 曲を再生し、そのアーティストの曲を追加",
     "search_mode_flat": "一致した曲だけを並べた単純なリスト",
     "search_mode_grouped": "上位の結果・曲・アーティスト・アルバムのセクション表示",
+    "search_mode_results": "検索結果",
+    "search_mode_results_desc": "タップした曲をすぐに再生し、続けて見つかった他の曲を表示順に再生します。",
+    "search_mode_results_summary": "検索結果 — 曲を再生し、続けて他の検索結果を再生",
     "search_mode_shuffle": "全曲シャッフル",
     "search_mode_shuffle_desc": "タップした曲をすぐに再生し、ライブラリ全体をランダムな順でキューに追加します。",
     "search_mode_shuffle_summary": "全曲シャッフル — 曲を再生し、ライブラリ全体をシャッフルしてキューへ",
@@ -1093,5 +1096,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 59
+  "version": 60
 }

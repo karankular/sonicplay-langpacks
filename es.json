@@ -490,6 +490,9 @@
     "search_mode_artist_summary": "Cola del artista: reproducir la canción y añadir sus otras canciones",
     "search_mode_flat": "Una sola lista con las canciones coincidentes",
     "search_mode_grouped": "Secciones de Mejor resultado, Canciones, Artistas y Álbumes",
+    "search_mode_results": "Resultados de búsqueda",
+    "search_mode_results_desc": "Reproducir de inmediato la canción tocada y después las demás canciones encontradas, en el orden mostrado.",
+    "search_mode_results_summary": "Resultados de búsqueda: reproducir la canción y después los demás resultados",
     "search_mode_shuffle": "Aleatorio total",
     "search_mode_shuffle_desc": "Reproducir de inmediato la canción tocada y añadir toda tu biblioteca en orden aleatorio.",
     "search_mode_shuffle_summary": "Aleatorio total: reproducir la canción y encolar toda la biblioteca al azar",
@@ -1093,5 +1096,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 59
+  "version": 60
 }

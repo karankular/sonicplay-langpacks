@@ -490,6 +490,9 @@
     "search_mode_artist_summary": "Interpreten-Warteschlange — Titel abspielen, dann Titel des Interpreten anhängen",
     "search_mode_flat": "Eine einfache Liste passender Titel",
     "search_mode_grouped": "Abschnitte für bestes Ergebnis, Titel, Interpreten und Alben",
+    "search_mode_results": "Suchergebnisse",
+    "search_mode_results_desc": "Den angetippten Titel sofort abspielen, dann die anderen gefundenen Titel in der angezeigten Reihenfolge.",
+    "search_mode_results_summary": "Suchergebnisse — Titel abspielen, dann die anderen Treffer",
     "search_mode_shuffle": "Alles mischen",
     "search_mode_shuffle_desc": "Den angetippten Titel sofort abspielen und dann die ganze Mediathek in zufälliger Reihenfolge anhängen.",
     "search_mode_shuffle_summary": "Alles mischen — Titel abspielen, dann ganze Mediathek zufällig anhängen",
@@ -1093,5 +1096,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 60
+  "version": 61
 }

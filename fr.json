@@ -490,6 +490,9 @@
     "search_mode_artist_summary": "File artiste — lire le morceau, puis ajouter les morceaux de l'artiste",
     "search_mode_flat": "Une simple liste des morceaux correspondants",
     "search_mode_grouped": "Sections Meilleur résultat, Morceaux, Artistes et Albums",
+    "search_mode_results": "Résultats de recherche",
+    "search_mode_results_desc": "Lire immédiatement le morceau touché, puis les autres morceaux trouvés, dans l'ordre affiché.",
+    "search_mode_results_summary": "Résultats de recherche — lire le morceau, puis les autres résultats",
     "search_mode_shuffle": "Tout mélanger",
     "search_mode_shuffle_desc": "Lire immédiatement le morceau touché, puis ajouter toute votre bibliothèque en ordre aléatoire.",
     "search_mode_shuffle_summary": "Tout mélanger — lire le morceau, puis toute la bibliothèque en aléatoire",
@@ -1093,5 +1096,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 61
+  "version": 62
 }

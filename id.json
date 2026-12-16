@@ -490,6 +490,9 @@
     "search_mode_artist_summary": "Antrean artis — putar lagunya, lalu tambahkan lagu artis itu ke antrean",
     "search_mode_flat": "Satu daftar datar berisi lagu yang cocok",
     "search_mode_grouped": "Bagian Hasil teratas, Lagu, Artis & Album",
+    "search_mode_results": "Hasil pencarian",
+    "search_mode_results_desc": "Langsung putar lagu yang diketuk, lalu lagu lain yang ditemukan, sesuai urutan yang tampil.",
+    "search_mode_results_summary": "Hasil pencarian — putar lagunya, lalu hasil lainnya",
     "search_mode_shuffle": "Acak semua",
     "search_mode_shuffle_desc": "Langsung putar lagu yang diketuk, lalu tambahkan seluruh pustaka Anda dalam urutan acak.",
     "search_mode_shuffle_summary": "Acak semua — putar lagunya, lalu antrekan seluruh pustaka secara acak",
@@ -1093,5 +1096,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 59
+  "version": 60
 }

@@ -215,6 +215,9 @@
     "home_auto_play": "Continuar con la siguiente carpeta",
     "home_choose_music_folder": "Elige tus carpetas de música en Ajustes → Biblioteca o añade un servidor abajo.",
     "home_composers": "Compositores",
+    "home_continue_listening": "Seguir escuchando",
+    "home_continue_open": "Abrir",
+    "home_continue_remove": "Quitar de esta fila",
     "home_dac_configuration": "Configuración del DAC",
     "home_favorites": "Favoritos",
     "home_folders": "Carpetas",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 60
+  "version": 61
 }

@@ -215,6 +215,9 @@
     "home_auto_play": "Mit nächstem Ordner fortfahren",
     "home_choose_music_folder": "Wähle deine Musikordner unter Einstellungen → Mediathek oder füge unten einen Server hinzu.",
     "home_composers": "Komponisten",
+    "home_continue_listening": "Weiterhören",
+    "home_continue_open": "Öffnen",
+    "home_continue_remove": "Aus dieser Reihe entfernen",
     "home_dac_configuration": "DAC-Konfiguration",
     "home_favorites": "Favoriten",
     "home_folders": "Ordner",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 61
+  "version": 62
 }

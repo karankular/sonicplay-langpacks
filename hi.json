@@ -215,6 +215,9 @@
     "home_auto_play": "अगले फ़ोल्डर पर जारी रखें",
     "home_choose_music_folder": "सेटिंग → लाइब्रेरी में अपने संगीत फ़ोल्डर चुनें, या नीचे कोई सर्वर जोड़ें।",
     "home_composers": "संगीतकार",
+    "home_continue_listening": "सुनना जारी रखें",
+    "home_continue_open": "खोलें",
+    "home_continue_remove": "इस पंक्ति से हटाएँ",
     "home_dac_configuration": "DAC सेटअप",
     "home_favorites": "पसंदीदा",
     "home_folders": "फ़ोल्डर",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 60
+  "version": 61
 }

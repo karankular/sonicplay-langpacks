@@ -215,6 +215,9 @@
     "home_auto_play": "次のフォルダへ進む",
     "home_choose_music_folder": "設定 → ライブラリで音楽フォルダを選ぶか、下からサーバーを追加してください。",
     "home_composers": "作曲者",
+    "home_continue_listening": "続きから聴く",
+    "home_continue_open": "開く",
+    "home_continue_remove": "この列から削除",
     "home_dac_configuration": "DAC の設定",
     "home_favorites": "お気に入り",
     "home_folders": "フォルダ",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 60
+  "version": 61
 }

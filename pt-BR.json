@@ -215,6 +215,9 @@
     "home_auto_play": "Continuar para a próxima pasta",
     "home_choose_music_folder": "Escolha suas pastas de música em Configurações → Biblioteca ou adicione um servidor abaixo.",
     "home_composers": "Compositores",
+    "home_continue_listening": "Continuar ouvindo",
+    "home_continue_open": "Abrir",
+    "home_continue_remove": "Remover desta fileira",
     "home_dac_configuration": "Configuração do DAC",
     "home_favorites": "Favoritas",
     "home_folders": "Pastas",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 60
+  "version": 61
 }

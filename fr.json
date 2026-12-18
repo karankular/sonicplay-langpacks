@@ -215,6 +215,9 @@
     "home_auto_play": "Passer au dossier suivant",
     "home_choose_music_folder": "Choisissez vos dossiers de musique dans Paramètres → Bibliothèque, ou ajoutez un serveur ci-dessous.",
     "home_composers": "Compositeurs",
+    "home_continue_listening": "Reprendre l'écoute",
+    "home_continue_open": "Ouvrir",
+    "home_continue_remove": "Retirer de cette rangée",
     "home_dac_configuration": "Configuration du DAC",
     "home_favorites": "Favoris",
     "home_folders": "Dossiers",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 62
+  "version": 63
 }

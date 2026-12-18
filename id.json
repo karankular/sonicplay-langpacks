@@ -215,6 +215,9 @@
     "home_auto_play": "Lanjut ke Folder Berikutnya",
     "home_choose_music_folder": "Pilih folder musik Anda di Pengaturan → Pustaka, atau tambahkan server di bawah.",
     "home_composers": "Komposer",
+    "home_continue_listening": "Lanjutkan mendengarkan",
+    "home_continue_open": "Buka",
+    "home_continue_remove": "Hapus dari baris ini",
     "home_dac_configuration": "Konfigurasi DAC",
     "home_favorites": "Favorit",
     "home_folders": "Folder",
@@ -1096,5 +1099,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 60
+  "version": 61
 }

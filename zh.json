@@ -134,6 +134,7 @@
     "dac_usb_unsupported_body": "此设备无法连接 USB 音频设备，因此这里没有可配置的内容。SonicPlay 的其他功能均可正常使用。",
     "dac_usb_unsupported_title": "不支持 USB 音频",
     "dac_use_software_volume": "使用软件音量",
+    "delete_part_of_file": "这首歌是同一个文件（光盘映像或 cue 表的文件）中的多首歌曲之一。删除其专辑即可删除该文件。",
     "download_already_queued": "已在下载中",
     "download_choose_folder": "请先选择下载文件夹",
     "download_finished": "已下载 %1$d / %2$d 首歌曲",
@@ -1099,5 +1100,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 52
+  "version": 53
 }

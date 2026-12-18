@@ -134,6 +134,7 @@
     "dac_usb_unsupported_body": "Dieses Gerät kann keine USB-Audiogeräte anschließen, daher gibt es hier nichts einzustellen. Alles andere in SonicPlay funktioniert wie gewohnt.",
     "dac_usb_unsupported_title": "USB-Audio nicht unterstützt",
     "dac_use_software_volume": "Software-Lautstärke verwenden",
+    "delete_part_of_file": "Dieser Titel ist einer von mehreren in einer einzigen Datei (einem Disc-Image oder der Datei eines Cue-Sheets). Lösche sein Album, um die Datei zu löschen.",
     "download_already_queued": "Wird bereits heruntergeladen",
     "download_choose_folder": "Wähle zuerst einen Download-Ordner",
     "download_finished": "%1$d von %2$d Titeln heruntergeladen",
@@ -1099,5 +1100,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 62
+  "version": 63
 }

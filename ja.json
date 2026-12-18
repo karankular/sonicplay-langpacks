@@ -134,6 +134,7 @@
     "dac_usb_unsupported_body": "この端末は USB オーディオ機器を接続できないため、ここで設定するものはありません。SonicPlay のその他の機能は通常どおり使えます。",
     "dac_usb_unsupported_title": "USB オーディオは非対応",
     "dac_use_software_volume": "ソフトウェア音量を使う",
+    "delete_part_of_file": "この曲は 1 つのファイル（ディスクイメージまたは cue シートのファイル）に含まれる複数の曲のうちの 1 曲です。ファイルを削除するには、そのアルバムを削除してください。",
     "download_already_queued": "すでにダウンロード中です",
     "download_choose_folder": "まずダウンロードフォルダを選択してください",
     "download_finished": "%2$d 曲中 %1$d 曲をダウンロードしました",
@@ -1099,5 +1100,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 61
+  "version": 62
 }

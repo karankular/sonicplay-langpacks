@@ -134,6 +134,7 @@
     "dac_usb_unsupported_body": "Cet appareil ne peut pas connecter de périphériques audio USB, il n'y a donc rien à configurer ici. Tout le reste de SonicPlay fonctionne normalement.",
     "dac_usb_unsupported_title": "Audio USB non pris en charge",
     "dac_use_software_volume": "Utiliser le volume logiciel",
+    "delete_part_of_file": "Ce titre fait partie de plusieurs titres d’un même fichier (une image disque ou le fichier d’une feuille cue). Supprimez son album pour supprimer le fichier.",
     "download_already_queued": "Déjà en cours de téléchargement",
     "download_choose_folder": "Choisissez d'abord un dossier de téléchargement",
     "download_finished": "%1$d titres sur %2$d téléchargés",
@@ -1099,5 +1100,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 63
+  "version": 64
 }

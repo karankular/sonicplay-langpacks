@@ -134,6 +134,7 @@
     "dac_usb_unsupported_body": "Perangkat ini tidak dapat menghubungkan perangkat audio USB, jadi tidak ada yang perlu diatur di sini. Semua hal lain di SonicPlay berfungsi seperti biasa.",
     "dac_usb_unsupported_title": "Audio USB tidak didukung",
     "dac_use_software_volume": "Gunakan volume perangkat lunak",
+    "delete_part_of_file": "Lagu ini salah satu dari beberapa lagu dalam satu file (image disk atau file cue sheet). Hapus albumnya untuk menghapus file tersebut.",
     "download_already_queued": "Sudah sedang diunduh",
     "download_choose_folder": "Pilih folder unduhan terlebih dahulu",
     "download_finished": "%1$d dari %2$d lagu diunduh",
@@ -1099,5 +1100,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 61
+  "version": 62
 }

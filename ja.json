@@ -954,8 +954,8 @@
     "story_best_format": "聴いた最高音質",
     "story_busiest_hour": "いちばん聴いた時間",
     "story_busiest_month": "いちばん聴いた月",
-    "story_caption_song": "SonicPlay で %1$s（%2$s）を聴いています。%3$s",
-    "story_caption_year": "わたしの %1$s オン・レコード、SonicPlay で作成。%2$s",
+    "story_caption_song": "%1$s で再生中",
+    "story_caption_year": "%1$s で作成",
     "story_hires_plays": "Hi-Res 再生",
     "story_hours_of_music": "時間の音楽",
     "story_listening_to": "いま聴いている曲",
@@ -1134,5 +1134,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 64
+  "version": 65
 }

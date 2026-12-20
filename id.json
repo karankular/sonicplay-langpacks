@@ -954,8 +954,8 @@
     "story_best_format": "kualitas terbaik",
     "story_busiest_hour": "jam tersibukku",
     "story_busiest_month": "bulan tersibukku",
-    "story_caption_song": "Mendengarkan %1$s oleh %2$s di SonicPlay. %3$s",
-    "story_caption_year": "%1$s-ku dalam rekaman, dibuat dengan SonicPlay. %2$s",
+    "story_caption_song": "Mendengarkan dengan %1$s",
+    "story_caption_year": "Dibuat dengan %1$s",
     "story_hires_plays": "putaran Hi-Res",
     "story_hours_of_music": "jam musik",
     "story_listening_to": "Mendengarkan",
@@ -1134,5 +1134,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 63
+  "version": 64
 }

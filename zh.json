@@ -954,8 +954,8 @@
     "story_best_format": "我听过的最佳音质",
     "story_busiest_hour": "我听得最多的时刻",
     "story_busiest_month": "我听得最多的月份",
-    "story_caption_song": "正在用 SonicPlay 听 %2$s 的《%1$s》。%3$s",
-    "story_caption_year": "我的 %1$s 年度唱片，由 SonicPlay 制作。%2$s",
+    "story_caption_song": "正在用 %1$s 听",
+    "story_caption_year": "由 %1$s 制作",
     "story_hires_plays": "次 Hi-Res 播放",
     "story_hours_of_music": "小时音乐",
     "story_listening_to": "正在听",
@@ -1134,5 +1134,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 54
+  "version": 55
 }

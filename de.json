@@ -954,8 +954,8 @@
     "story_best_format": "die beste Qualität",
     "story_busiest_hour": "meine stärkste Stunde",
     "story_busiest_month": "mein stärkster Monat",
-    "story_caption_song": "Ich höre %1$s von %2$s mit SonicPlay. %3$s",
-    "story_caption_year": "Mein %1$s auf Platte, gemacht mit SonicPlay. %2$s",
+    "story_caption_song": "Gehört mit %1$s",
+    "story_caption_year": "Gemacht mit %1$s",
     "story_hires_plays": "Hi-Res-Wiedergaben",
     "story_hours_of_music": "Stunden Musik",
     "story_listening_to": "Läuft gerade",
@@ -1134,5 +1134,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 64
+  "version": 65
 }

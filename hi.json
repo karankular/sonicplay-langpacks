@@ -954,8 +954,8 @@
     "story_best_format": "सबसे अच्छी क्वालिटी",
     "story_busiest_hour": "सबसे ज़्यादा इस समय",
     "story_busiest_month": "सबसे ज़्यादा इस महीने",
-    "story_caption_song": "SonicPlay पर सुन रहे हैं: %1$s, %2$s. %3$s",
-    "story_caption_year": "मेरा %1$s ऑन रिकॉर्ड, SonicPlay से बना। %2$s",
+    "story_caption_song": "%1$s पर सुन रहे हैं",
+    "story_caption_year": "%1$s से बना",
     "story_hires_plays": "Hi-Res में सुने",
     "story_hours_of_music": "घंटे संगीत",
     "story_listening_to": "अभी सुन रहे हैं",
@@ -1134,5 +1134,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 63
+  "version": 64
 }

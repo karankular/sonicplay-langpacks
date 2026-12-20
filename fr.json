@@ -954,8 +954,8 @@
     "story_best_format": "la meilleure qualité écoutée",
     "story_busiest_hour": "mon heure la plus musicale",
     "story_busiest_month": "mon mois le plus musical",
-    "story_caption_song": "J’écoute %1$s de %2$s sur SonicPlay. %3$s",
-    "story_caption_year": "Mon %1$s sur disque, fait avec SonicPlay. %2$s",
+    "story_caption_song": "J’écoute avec %1$s",
+    "story_caption_year": "Fait avec %1$s",
     "story_hires_plays": "écoutes Hi-Res",
     "story_hours_of_music": "heures de musique",
     "story_listening_to": "J’écoute",
@@ -1134,5 +1134,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 65
+  "version": 66
 }

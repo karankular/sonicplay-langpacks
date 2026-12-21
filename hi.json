@@ -865,6 +865,8 @@
     "settings_sync_speed_full": "पूरी",
     "settings_sync_speed_gentle": "धीमी",
     "settings_sync_speed_moderate": "मध्यम",
+    "settings_take_dac_over_other_audio": "दूसरी आवाज़ चलते समय भी DAC लें",
+    "settings_take_dac_over_other_audio_desc": "अगर फ़ोन किसी दूसरी आवाज़ के चलने की सूचना देता है और इस वजह से बिट-परफेक्ट कभी शुरू नहीं होता, तो इसे चालू करें। तब SonicPlay फिर भी DAC ले लेता है, और दूसरे ऐप्स की आवाज़ उससे नहीं आती। कुछ फ़ोन पर इसके बाद USB फ़ोन रीस्टार्ट करने तक काम करना बंद कर सकता है।",
     "settings_tell_friends_about_sonicplay": "अपने दोस्तों को SonicPlay के बारे में बताएं",
     "settings_theme": "थीम",
     "settings_tunnel": "टनल",
@@ -1134,5 +1136,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 64
+  "version": 65
 }

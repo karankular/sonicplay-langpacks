@@ -865,6 +865,8 @@
     "settings_sync_speed_full": "全速",
     "settings_sync_speed_gentle": "低速",
     "settings_sync_speed_moderate": "适中",
+    "settings_take_dac_over_other_audio": "其他音频播放时也占用 DAC",
+    "settings_take_dac_over_other_audio_desc": "如果手机报告有其他声音在播放，导致 Bit-Perfect 一直无法启动，请开启此项。SonicPlay 会照样占用 DAC，其他应用的声音将不再从 DAC 输出。在少数手机上，这可能导致 USB 在重启手机前无法使用。",
     "settings_tell_friends_about_sonicplay": "把 SonicPlay 分享给朋友",
     "settings_theme": "主题",
     "settings_tunnel": "隧道",
@@ -1134,5 +1136,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 55
+  "version": 56
 }

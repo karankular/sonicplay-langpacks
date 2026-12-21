@@ -865,6 +865,8 @@
     "settings_sync_speed_full": "最大",
     "settings_sync_speed_gentle": "控えめ",
     "settings_sync_speed_moderate": "標準",
+    "settings_take_dac_over_other_audio": "他の音声の再生中も DAC を使う",
+    "settings_take_dac_over_other_audio_desc": "端末が他の音声の再生を報告するためにビットパーフェクトが始まらない場合にオンにします。SonicPlay はそれでも DAC を使い、他のアプリの音は DAC から出なくなります。一部の端末では、端末を再起動するまで USB が使えなくなることがあります。",
     "settings_tell_friends_about_sonicplay": "友だちに SonicPlay を教える",
     "settings_theme": "テーマ",
     "settings_tunnel": "トンネル",
@@ -1134,5 +1136,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 65
+  "version": 66
 }

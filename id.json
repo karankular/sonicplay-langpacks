@@ -865,6 +865,8 @@
     "settings_sync_speed_full": "Penuh",
     "settings_sync_speed_gentle": "Pelan",
     "settings_sync_speed_moderate": "Sedang",
+    "settings_take_dac_over_other_audio": "Ambil DAC meski audio lain sedang diputar",
+    "settings_take_dac_over_other_audio_desc": "Aktifkan jika bit-perfect tidak pernah mulai karena ponsel melaporkan ada suara lain yang diputar. SonicPlay tetap mengambil DAC, dan suara dari aplikasi lain tidak lagi keluar darinya. Di beberapa ponsel, USB bisa berhenti berfungsi sampai ponsel dimulai ulang.",
     "settings_tell_friends_about_sonicplay": "Ceritakan SonicPlay kepada teman Anda",
     "settings_theme": "Tema",
     "settings_tunnel": "Terowongan",
@@ -1134,5 +1136,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 64
+  "version": 65
 }

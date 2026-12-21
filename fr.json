@@ -865,6 +865,8 @@
     "settings_sync_speed_full": "Maximale",
     "settings_sync_speed_gentle": "Douce",
     "settings_sync_speed_moderate": "Modérée",
+    "settings_take_dac_over_other_audio": "Prendre le DAC même si un autre son est joué",
+    "settings_take_dac_over_other_audio_desc": "Activez-le si le mode bit-perfect ne démarre jamais parce que le téléphone signale un autre son en cours de lecture. SonicPlay prend alors le DAC quand même, et le son des autres applications n'en sort plus. Sur quelques téléphones, l'USB peut alors cesser de fonctionner jusqu'au redémarrage du téléphone.",
     "settings_tell_friends_about_sonicplay": "Parlez de SonicPlay à vos amis",
     "settings_theme": "Thème",
     "settings_tunnel": "Tunnel",
@@ -1134,5 +1136,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 66
+  "version": 67
 }

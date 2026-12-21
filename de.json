@@ -865,6 +865,8 @@
     "settings_sync_speed_full": "Voll",
     "settings_sync_speed_gentle": "Schonend",
     "settings_sync_speed_moderate": "Mittel",
+    "settings_take_dac_over_other_audio": "DAC auch bei anderer Wiedergabe übernehmen",
+    "settings_take_dac_over_other_audio_desc": "Schalte das ein, wenn Bit-perfect nie startet, weil das Telefon eine andere Wiedergabe meldet. SonicPlay übernimmt den DAC dann trotzdem, und der Ton anderer Apps kommt nicht mehr aus ihm. Auf wenigen Telefonen kann USB danach bis zu einem Neustart des Telefons nicht mehr funktionieren.",
     "settings_tell_friends_about_sonicplay": "Erzähl deinen Freunden von SonicPlay",
     "settings_theme": "Design",
     "settings_tunnel": "Tunnel",
@@ -1134,5 +1136,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 65
+  "version": 66
 }

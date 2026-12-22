@@ -837,6 +837,7 @@
     "settings_show_one_tap_play_next": "Mostra um ícone “Tocar em seguida” de um toque nas músicas",
     "settings_songs": "Músicas",
     "settings_spatial_audio": "Áudio espacial",
+    "settings_speed_desc": "Mostra um controle de velocidade na tela de reprodução: de 0,5× a 2×, mudando o tom ou não.",
     "settings_splash_style": "Tela de abertura",
     "settings_splash_style_desc": "A tela exibida enquanto o SonicPlay abre. Vale a partir da próxima vez que você abrir o app.",
     "settings_storage_used": "Armazenamento usado",
@@ -1148,5 +1149,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 66
+  "version": 67
 }

@@ -837,6 +837,7 @@
     "settings_show_one_tap_play_next": "गानों पर एक टैप वाला “आगे चलाएं” आइकन दिखाता है",
     "settings_songs": "गाने",
     "settings_spatial_audio": "स्थानिक ऑडियो",
+    "settings_speed_desc": "Now Playing पर गति का नियंत्रण दिखाएँ: 0.5× से 2× तक, पिच बदलकर या बिना बदले।",
     "settings_splash_style": "स्टार्ट स्क्रीन",
     "settings_splash_style_desc": "SonicPlay खुलते समय दिखने वाली स्क्रीन। अगली बार ऐप खोलने पर लागू होगी।",
     "settings_storage_used": "इस्तेमाल हुआ स्टोरेज",
@@ -1148,5 +1149,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 66
+  "version": 68
 }

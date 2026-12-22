@@ -837,6 +837,7 @@
     "settings_show_one_tap_play_next": "Zeigt bei Titeln ein Symbol „Als Nächstes“ für einen Tipp",
     "settings_songs": "Titel",
     "settings_spatial_audio": "Räumlicher Klang",
+    "settings_speed_desc": "Zeigt auf dem Wiedergabebildschirm eine Temporegelung an: 0,5× bis 2×, mit oder ohne Änderung der Tonhöhe.",
     "settings_splash_style": "Startbildschirm",
     "settings_splash_style_desc": "Der Bildschirm, der beim Öffnen von SonicPlay erscheint. Gilt ab dem nächsten Öffnen der App.",
     "settings_storage_used": "Belegter Speicher",
@@ -1148,5 +1149,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 67
+  "version": 69
 }

@@ -837,6 +837,7 @@
     "settings_show_one_tap_play_next": "Affiche une icône « Lire ensuite » en un touché sur les titres",
     "settings_songs": "Titres",
     "settings_spatial_audio": "Audio spatial",
+    "settings_speed_desc": "Affiche un réglage de vitesse sur l’écran de lecture : de 0,5× à 2×, avec ou sans changement de hauteur.",
     "settings_splash_style": "Écran de démarrage",
     "settings_splash_style_desc": "L'écran affiché pendant l'ouverture de SonicPlay. Prend effet à la prochaine ouverture de l'application.",
     "settings_storage_used": "Espace utilisé",
@@ -1148,5 +1149,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 68
+  "version": 69
 }

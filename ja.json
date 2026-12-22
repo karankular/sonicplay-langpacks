@@ -837,6 +837,7 @@
     "settings_show_one_tap_play_next": "曲にワンタップの「次に再生」アイコンを表示します",
     "settings_songs": "曲",
     "settings_spatial_audio": "空間オーディオ",
+    "settings_speed_desc": "再生画面に速度の調整を表示します。0.5×～2×、音の高さは変えることも保つこともできます。",
     "settings_splash_style": "起動画面",
     "settings_splash_style_desc": "SonicPlay の起動中に表示される画面です。次回アプリを開いたときから反映されます。",
     "settings_storage_used": "使用中のストレージ",
@@ -1148,5 +1149,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 67
+  "version": 68
 }

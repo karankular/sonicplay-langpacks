@@ -837,6 +837,7 @@
     "settings_show_one_tap_play_next": "Tampilkan ikon “Putar berikutnya” sekali ketuk pada lagu",
     "settings_songs": "Lagu",
     "settings_spatial_audio": "Audio spasial",
+    "settings_speed_desc": "Tampilkan pengatur kecepatan di layar pemutaran: 0,5× hingga 2×, dengan atau tanpa mengubah nada.",
     "settings_splash_style": "Layar pembuka",
     "settings_splash_style_desc": "Layar yang tampil saat SonicPlay dibuka. Berlaku mulai saat aplikasi dibuka berikutnya.",
     "settings_storage_used": "Penyimpanan Terpakai",
@@ -1148,5 +1149,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 66
+  "version": 67
 }

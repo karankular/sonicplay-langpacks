@@ -26,6 +26,8 @@
     "battery_prompt_body": "Ponsel Anda bisa menjeda atau menghentikan SonicPlay saat layar mati — terutama dengan DAC USB. Izinkan aktivitas latar belakang (matikan optimasi baterai) agar musik tetap berjalan saat layar terkunci.",
     "battery_prompt_title": "Terus memutar di latar belakang",
     "cassette_desc": "Layar pemutaran berupa kaset: gulungan berputar mengikuti lagu dan tombol menghilang sendiri. Tersedia enam gaya.",
+    "cassette_lights_out_brightness_desc": "Seberapa terang lampu di atas kaset. Ketuk dua kali bagian tengah kaset untuk mematikan lampu.",
+    "cassette_lights_out_desc": "Hanya satu lampu di atas pita. Layar tetap menyala selama musik diputar.",
     "cassette_style": "Gaya kaset",
     "cassette_style_clear": "Transparan",
     "cassette_style_cover": "Sampul album",
@@ -1158,5 +1160,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 68
+  "version": 69
 }

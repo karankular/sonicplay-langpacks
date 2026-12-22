@@ -26,6 +26,8 @@
     "battery_prompt_body": "屏幕关闭时，手机可能会暂停或停止 SonicPlay 的播放——尤其是在使用 USB DAC 时。请允许后台活动（关闭电池优化），以便在锁屏状态下音乐也能持续播放。",
     "battery_prompt_title": "保持后台播放",
     "cassette_desc": "正在播放界面变成一盘磁带：卷轴随歌曲转动，按钮会自动隐去。共有六种样式可选。",
+    "cassette_lights_out_brightness_desc": "照在磁带上的灯光亮度。双击磁带中间即可关灯。",
+    "cassette_lights_out_desc": "只留一盏灯照着磁带。播放音乐时屏幕保持常亮。",
     "cassette_style": "磁带样式",
     "cassette_style_clear": "透明",
     "cassette_style_cover": "专辑封面",
@@ -1158,5 +1160,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 60
+  "version": 61
 }

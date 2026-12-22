@@ -26,6 +26,8 @@
     "battery_prompt_body": "Votre téléphone peut mettre SonicPlay en pause ou l'arrêter quand l'écran est éteint — en particulier avec un DAC USB. Autorisez l'activité en arrière-plan (désactivez l'optimisation de la batterie) pour que la musique continue écran verrouillé.",
     "battery_prompt_title": "Continuer la lecture en arrière-plan",
     "cassette_desc": "L’écran de lecture devient une cassette : les bobines tournent avec le morceau et les boutons s’effacent. Six styles au choix.",
+    "cassette_lights_out_brightness_desc": "La luminosité de la lampe au-dessus de la cassette. Touchez deux fois le milieu de la cassette pour éteindre les lumières.",
+    "cassette_lights_out_desc": "Une seule lampe au-dessus de la bande. L’écran reste allumé pendant la lecture.",
     "cassette_style": "Style de cassette",
     "cassette_style_clear": "Transparente",
     "cassette_style_cover": "Pochette",
@@ -1158,5 +1160,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 70
+  "version": 71
 }

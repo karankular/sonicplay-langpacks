@@ -26,6 +26,8 @@
     "battery_prompt_body": "画面を消すと、特に USB DAC 使用時に SonicPlay が一時停止・終了されることがあります。バックグラウンド動作を許可（電池の最適化を解除）すると、画面ロック中も音楽が続きます。",
     "battery_prompt_title": "バックグラウンドで再生を続ける",
     "cassette_desc": "再生画面をカセットテープにします。リールが曲に合わせて回り、ボタンは自動的に消えます。6種類のデザインから選べます。",
+    "cassette_lights_out_brightness_desc": "カセットを照らすランプの明るさです。カセットの中央をダブルタップすると消灯します。",
+    "cassette_lights_out_desc": "テープを照らすランプだけを残します。再生中は画面が消えません。",
     "cassette_style": "カセットのデザイン",
     "cassette_style_clear": "クリア",
     "cassette_style_cover": "アルバムジャケット",
@@ -1158,5 +1160,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 69
+  "version": 70
 }

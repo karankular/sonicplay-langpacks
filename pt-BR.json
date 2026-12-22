@@ -26,6 +26,8 @@
     "battery_prompt_body": "Seu celular pode pausar ou encerrar o SonicPlay com a tela desligada — principalmente com um DAC USB. Permita a atividade em segundo plano (desative a otimização de bateria) para a música continuar com a tela bloqueada.",
     "battery_prompt_title": "Continuar tocando em segundo plano",
     "cassette_desc": "A tela de reprodução como uma fita cassete: os carretéis giram com a música e os botões somem. Seis estilos para escolher.",
+    "cassette_lights_out_brightness_desc": "O brilho da lâmpada sobre a fita cassete. Toque duas vezes no meio da fita para apagar as luzes.",
+    "cassette_lights_out_desc": "Só uma lâmpada sobre a fita. A tela fica ligada enquanto a música toca.",
     "cassette_style": "Estilo da fita",
     "cassette_style_clear": "Transparente",
     "cassette_style_cover": "Capa do álbum",
@@ -1158,5 +1160,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 68
+  "version": 69
 }

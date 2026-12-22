@@ -26,6 +26,8 @@
     "battery_prompt_body": "Dein Telefon kann SonicPlay bei ausgeschaltetem Display pausieren oder beenden — besonders mit einem USB-DAC. Erlaube Hintergrundaktivität (Akku-Optimierung deaktivieren), damit die Musik bei gesperrtem Display weiterläuft.",
     "battery_prompt_title": "Wiedergabe im Hintergrund",
     "cassette_desc": "Der Wiedergabebildschirm als Kassette: Die Spulen drehen sich mit dem Song, und die Tasten blenden sich aus. Sechs Designs zur Auswahl.",
+    "cassette_lights_out_brightness_desc": "Wie hell die Lampe über der Kassette ist. Tippe zweimal auf die Mitte der Kassette, um das Licht auszuschalten.",
+    "cassette_lights_out_desc": "Nur eine Lampe über dem Band. Der Bildschirm bleibt an, solange Musik läuft.",
     "cassette_style": "Kassettendesign",
     "cassette_style_clear": "Transparent",
     "cassette_style_cover": "Albumcover",
@@ -1158,5 +1160,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 70
+  "version": 71
 }

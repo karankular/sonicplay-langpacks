@@ -25,6 +25,15 @@
     "audio_info_standard": "Reproducción estándar",
     "battery_prompt_body": "Tu teléfono puede pausar o detener SonicPlay con la pantalla apagada, sobre todo con un DAC USB. Permite la actividad en segundo plano (desactiva la optimización de batería) para que la música siga con la pantalla bloqueada.",
     "battery_prompt_title": "Seguir sonando en segundo plano",
+    "cassette_desc": "La pantalla de reproducción como un casete: las bobinas giran con la canción y los botones se desvanecen. Seis estilos para elegir.",
+    "cassette_style": "Estilo de casete",
+    "cassette_style_clear": "Transparente",
+    "cassette_style_cover": "Portada",
+    "cassette_style_hifi": "Hi-Fi",
+    "cassette_style_mixtape": "Mixtape",
+    "cassette_style_portable": "Reproductor portátil",
+    "cassette_style_signature": "Signature",
+    "cassette_title": "Casete",
     "cast_cast": "Enviar",
     "cast_cast_to": "Enviar a",
     "cast_casting_to": "Enviando a",
@@ -1149,5 +1158,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 67
+  "version": 68
 }

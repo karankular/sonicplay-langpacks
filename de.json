@@ -25,6 +25,15 @@
     "audio_info_standard": "Normale Wiedergabe",
     "battery_prompt_body": "Dein Telefon kann SonicPlay bei ausgeschaltetem Display pausieren oder beenden — besonders mit einem USB-DAC. Erlaube Hintergrundaktivität (Akku-Optimierung deaktivieren), damit die Musik bei gesperrtem Display weiterläuft.",
     "battery_prompt_title": "Wiedergabe im Hintergrund",
+    "cassette_desc": "Der Wiedergabebildschirm als Kassette: Die Spulen drehen sich mit dem Song, und die Tasten blenden sich aus. Sechs Designs zur Auswahl.",
+    "cassette_style": "Kassettendesign",
+    "cassette_style_clear": "Transparent",
+    "cassette_style_cover": "Albumcover",
+    "cassette_style_hifi": "Hi-Fi",
+    "cassette_style_mixtape": "Mixtape",
+    "cassette_style_portable": "Taschenplayer",
+    "cassette_style_signature": "Signature",
+    "cassette_title": "Kassette",
     "cast_cast": "Streamen",
     "cast_cast_to": "Streamen auf",
     "cast_casting_to": "Streamt auf",
@@ -1149,5 +1158,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 69
+  "version": 70
 }

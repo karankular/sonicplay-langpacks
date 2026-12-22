@@ -25,6 +25,15 @@
     "audio_info_standard": "सामान्य प्लेबैक",
     "battery_prompt_body": "स्क्रीन बंद होने पर आपका फ़ोन SonicPlay को रोक या बंद कर सकता है — खासकर USB DAC के साथ। बैकग्राउंड गतिविधि की अनुमति दें (बैटरी ऑप्टिमाइज़ेशन बंद करें) ताकि स्क्रीन लॉक होने पर भी संगीत चलता रहे।",
     "battery_prompt_title": "बैकग्राउंड में चलता रहे",
+    "cassette_desc": "Now Playing एक कैसेट के रूप में: रीलें गाने के साथ घूमती हैं और बटन अपने आप छिप जाते हैं। चुनने के लिए छह स्टाइल।",
+    "cassette_style": "कैसेट स्टाइल",
+    "cassette_style_clear": "पारदर्शी",
+    "cassette_style_cover": "एल्बम कवर",
+    "cassette_style_hifi": "Hi-Fi",
+    "cassette_style_mixtape": "मिक्सटेप",
+    "cassette_style_portable": "पॉकेट प्लेयर",
+    "cassette_style_signature": "सिग्नेचर",
+    "cassette_title": "कैसेट",
     "cast_cast": "कास्ट करें",
     "cast_cast_to": "इस पर कास्ट करें",
     "cast_casting_to": "इस पर कास्ट हो रहा है",
@@ -1149,5 +1158,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 68
+  "version": 69
 }

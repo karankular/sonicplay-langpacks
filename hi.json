@@ -945,6 +945,18 @@
     "sort_recently_added": "हाल में जोड़े गए",
     "sort_songs": "गाने क्रमबद्ध करें",
     "sort_years": "वर्ष क्रमबद्ध करें",
+    "speed_bit_perfect_off": "गति बदली रहने तक Bit-Perfect बंद है। 1× पर यह फिर चालू हो जाता है।",
+    "speed_bit_perfect_on": "Bit-Perfect चालू है। दूसरी गति चुनने पर यह बंद होता है और 1× पर फिर चालू हो जाता है।",
+    "speed_button": "प्लेबैक की गति, %1$s",
+    "speed_faster": "तेज़",
+    "speed_keep_pitch": "पिच बनाए रखें",
+    "speed_keep_pitch_off": "पिच गति के साथ बदलती है, जैसे टर्नटेबल पर",
+    "speed_keep_pitch_on": "आवाज़ें और वाद्य सुर में रहते हैं",
+    "speed_original": "मूल गति",
+    "speed_plays_in": "%1$s का गाना %2$s में चलेगा",
+    "speed_reset": "रीसेट करें",
+    "speed_slower": "धीमा",
+    "speed_title": "प्लेबैक की गति",
     "splash_style_brand": "ब्रांड",
     "splash_style_pulse": "पल्स",
     "splash_style_vinyl": "विनाइल",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 65
+  "version": 66
 }

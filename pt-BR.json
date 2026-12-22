@@ -945,6 +945,18 @@
     "sort_recently_added": "Adicionadas recentemente",
     "sort_songs": "Ordenar músicas",
     "sort_years": "Ordenar anos",
+    "speed_bit_perfect_off": "O Bit-Perfect fica desligado enquanto a velocidade estiver alterada. 1× o liga de novo.",
+    "speed_bit_perfect_on": "O Bit-Perfect está ligado. Outra velocidade o desliga, e 1× o liga de novo.",
+    "speed_button": "Velocidade de reprodução, %1$s",
+    "speed_faster": "Mais rápido",
+    "speed_keep_pitch": "Manter o tom",
+    "speed_keep_pitch_off": "O tom muda com a velocidade, como em um toca-discos",
+    "speed_keep_pitch_on": "Vozes e instrumentos continuam afinados",
+    "speed_original": "Velocidade original",
+    "speed_plays_in": "%1$s toca em %2$s",
+    "speed_reset": "Redefinir",
+    "speed_slower": "Mais lento",
+    "speed_title": "Velocidade de reprodução",
     "splash_style_brand": "Marca",
     "splash_style_pulse": "Pulso",
     "splash_style_vinyl": "Vinil",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 65
+  "version": 66
 }

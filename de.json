@@ -945,6 +945,18 @@
     "sort_recently_added": "Zuletzt hinzugefügt",
     "sort_songs": "Titel sortieren",
     "sort_years": "Jahre sortieren",
+    "speed_bit_perfect_off": "Bit-Perfect ist aus, solange das Tempo geändert ist. 1× schaltet es wieder ein.",
+    "speed_bit_perfect_on": "Bit-Perfect ist an. Ein anderes Tempo schaltet es aus, 1× schaltet es wieder ein.",
+    "speed_button": "Wiedergabetempo, %1$s",
+    "speed_faster": "Schneller",
+    "speed_keep_pitch": "Tonhöhe beibehalten",
+    "speed_keep_pitch_off": "Die Tonhöhe ändert sich mit dem Tempo, wie beim Plattenspieler",
+    "speed_keep_pitch_on": "Stimmen und Instrumente bleiben gestimmt",
+    "speed_original": "Originaltempo",
+    "speed_plays_in": "%1$s dauert %2$s",
+    "speed_reset": "Zurücksetzen",
+    "speed_slower": "Langsamer",
+    "speed_title": "Wiedergabetempo",
     "splash_style_brand": "Marke",
     "splash_style_pulse": "Puls",
     "splash_style_vinyl": "Vinyl",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 66
+  "version": 67
 }

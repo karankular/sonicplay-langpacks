@@ -945,6 +945,18 @@
     "sort_recently_added": "最近添加",
     "sort_songs": "歌曲排序",
     "sort_years": "年份排序",
+    "speed_bit_perfect_off": "更改速度期间 Bit-Perfect 保持关闭。恢复 1× 会重新开启。",
+    "speed_bit_perfect_on": "Bit-Perfect 已开启。选择其他速度会将其关闭，恢复 1× 会重新开启。",
+    "speed_button": "播放速度，%1$s",
+    "speed_faster": "更快",
+    "speed_keep_pitch": "保持音高",
+    "speed_keep_pitch_off": "音高随速度变化，如同黑胶唱机",
+    "speed_keep_pitch_on": "人声和乐器音准不变",
+    "speed_original": "原速",
+    "speed_plays_in": "%1$s 的歌曲 %2$s 播完",
+    "speed_reset": "重置",
+    "speed_slower": "更慢",
+    "speed_title": "播放速度",
     "splash_style_brand": "品牌",
     "splash_style_pulse": "脉动",
     "splash_style_vinyl": "黑胶",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 56
+  "version": 57
 }

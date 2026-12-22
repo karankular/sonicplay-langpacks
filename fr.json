@@ -945,6 +945,18 @@
     "sort_recently_added": "Ajoutés récemment",
     "sort_songs": "Trier les morceaux",
     "sort_years": "Trier les années",
+    "speed_bit_perfect_off": "Bit-Perfect est désactivé tant que la vitesse est modifiée. 1× le réactive.",
+    "speed_bit_perfect_on": "Bit-Perfect est activé. Une autre vitesse le désactive, 1× le réactive.",
+    "speed_button": "Vitesse de lecture, %1$s",
+    "speed_faster": "Plus rapide",
+    "speed_keep_pitch": "Conserver la hauteur",
+    "speed_keep_pitch_off": "La hauteur suit la vitesse, comme sur une platine vinyle",
+    "speed_keep_pitch_on": "Les voix et les instruments restent justes",
+    "speed_original": "Vitesse d'origine",
+    "speed_plays_in": "%1$s durent %2$s",
+    "speed_reset": "Réinitialiser",
+    "speed_slower": "Plus lent",
+    "speed_title": "Vitesse de lecture",
     "splash_style_brand": "Marque",
     "splash_style_pulse": "Pulsation",
     "splash_style_vinyl": "Vinyle",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 67
+  "version": 68
 }

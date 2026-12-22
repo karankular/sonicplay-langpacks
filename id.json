@@ -945,6 +945,18 @@
     "sort_recently_added": "Baru ditambahkan",
     "sort_songs": "Urutkan lagu",
     "sort_years": "Urutkan tahun",
+    "speed_bit_perfect_off": "Bit-Perfect nonaktif selama kecepatan diubah. 1× menyalakannya kembali.",
+    "speed_bit_perfect_on": "Bit-Perfect aktif. Kecepatan lain mematikannya, dan 1× menyalakannya kembali.",
+    "speed_button": "Kecepatan pemutaran, %1$s",
+    "speed_faster": "Lebih cepat",
+    "speed_keep_pitch": "Pertahankan nada",
+    "speed_keep_pitch_off": "Nada ikut berubah dengan kecepatan, seperti pada turntable",
+    "speed_keep_pitch_on": "Suara dan instrumen tetap selaras",
+    "speed_original": "Kecepatan asli",
+    "speed_plays_in": "%1$s diputar dalam %2$s",
+    "speed_reset": "Atur ulang",
+    "speed_slower": "Lebih lambat",
+    "speed_title": "Kecepatan pemutaran",
     "splash_style_brand": "Merek",
     "splash_style_pulse": "Denyut",
     "splash_style_vinyl": "Vinil",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 65
+  "version": 66
 }

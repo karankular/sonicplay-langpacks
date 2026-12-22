@@ -945,6 +945,18 @@
     "sort_recently_added": "追加が新しい順",
     "sort_songs": "曲を並べ替え",
     "sort_years": "年を並べ替え",
+    "speed_bit_perfect_off": "速度を変えている間、Bit-Perfect はオフです。1× に戻すと再びオンになります。",
+    "speed_bit_perfect_on": "Bit-Perfect がオンです。速度を変えるとオフになり、1× に戻すと再びオンになります。",
+    "speed_button": "再生速度、%1$s",
+    "speed_faster": "速く",
+    "speed_keep_pitch": "音の高さを保つ",
+    "speed_keep_pitch_off": "レコードプレーヤーのように、速度と一緒に音の高さも変わります",
+    "speed_keep_pitch_on": "声や楽器の音程は変わりません",
+    "speed_original": "元の速度",
+    "speed_plays_in": "%1$s の曲を %2$s で再生",
+    "speed_reset": "リセット",
+    "speed_slower": "遅く",
+    "speed_title": "再生速度",
     "splash_style_brand": "ブランド",
     "splash_style_pulse": "パルス",
     "splash_style_vinyl": "レコード",
@@ -1136,5 +1148,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 66
+  "version": 67
 }

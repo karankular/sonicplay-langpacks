@@ -13,6 +13,9 @@
     "albums_count": "%1$d एल्बम",
     "albums_none": "कोई एल्बम नहीं मिला",
     "artist_all_songs_by": "“%1$s” के सभी गाने",
+    "artist_info_asking": "कलाकार की जानकारी लाई जा रही है…",
+    "artist_info_no_answer": "जानकारी नहीं लाई जा सकी। फिर से कोशिश करने के लिए टैप करें",
+    "artist_info_nothing": "इस कलाकार के बारे में ऑनलाइन कुछ नहीं मिला",
     "artists_count": "%1$d कलाकार",
     "artists_none": "कोई कलाकार नहीं मिला",
     "audio_info_bit_perfect": "बिट-परफ़ेक्ट",
@@ -763,7 +766,7 @@
     "settings_metadata_choice_all": "सभी कलाकार",
     "settings_metadata_choice_opened": "जो कलाकार मैं खोलूँ",
     "settings_metadata_off": "बंद — कलाकारों के लिए सामान्य आइकन दिखेंगे, नेटवर्क इस्तेमाल नहीं होगा",
-    "settings_metadata_on": "MusicBrainz से कलाकारों की तस्वीरें, परिचय और शैलियाँ लाएँ (सिर्फ़ Wi-Fi पर)",
+    "settings_metadata_on": "Wikipedia से कलाकारों की तस्वीरें, परिचय और शैलियाँ लाएँ (सिर्फ़ Wi-Fi पर)",
     "settings_metadata_opened": "जब आप कोई कलाकार खोलते हैं, उनकी तस्वीर, परिचय और शैलियाँ ऑनलाइन खोजकर सहेजी जाती हैं। सिर्फ़ कलाकार का नाम भेजा जाता है",
     "settings_music_folders": "संगीत फ़ोल्डर",
     "settings_navigation_tabs": "नेविगेशन टैब",
@@ -1238,5 +1241,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 74
+  "version": 76
 }

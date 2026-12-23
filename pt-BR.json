@@ -13,6 +13,9 @@
     "albums_count": "%1$d álbuns",
     "albums_none": "Nenhum álbum encontrado",
     "artist_all_songs_by": "Todas as músicas de “%1$s”",
+    "artist_info_asking": "Buscando informações do artista…",
+    "artist_info_no_answer": "Não foi possível buscar as informações. Toque para tentar de novo",
+    "artist_info_nothing": "Nada encontrado on-line sobre este artista",
     "artists_count": "%1$d artistas",
     "artists_none": "Nenhum artista encontrado",
     "audio_info_bit_perfect": "Bit-perfect",
@@ -763,7 +766,7 @@
     "settings_metadata_choice_all": "Todos os artistas",
     "settings_metadata_choice_opened": "Artistas que eu abrir",
     "settings_metadata_off": "Desligado — os artistas mostram ícones genéricos, sem uso de rede",
-    "settings_metadata_on": "Baixar fotos, biografias e gêneros dos artistas do MusicBrainz (só no Wi-Fi)",
+    "settings_metadata_on": "Baixar fotos, biografias e gêneros dos artistas do Wikipedia (só no Wi-Fi)",
     "settings_metadata_opened": "Ao abrir um artista, a foto, a biografia e os gêneros são buscados on-line e guardados. Só o nome do artista é enviado",
     "settings_music_folders": "Pastas de música",
     "settings_navigation_tabs": "Abas de navegação",
@@ -1238,5 +1241,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 73
+  "version": 75
 }

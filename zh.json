@@ -13,6 +13,9 @@
     "albums_count": "%1$d 张专辑",
     "albums_none": "未找到专辑",
     "artist_all_songs_by": "“%1$s”的所有歌曲",
+    "artist_info_asking": "正在获取艺术家信息…",
+    "artist_info_no_answer": "无法获取艺术家信息，点按重试",
+    "artist_info_nothing": "未在网上找到该艺术家的信息",
     "artists_count": "%1$d 位艺术家",
     "artists_none": "未找到艺术家",
     "audio_info_bit_perfect": "Bit-Perfect",
@@ -763,7 +766,7 @@
     "settings_metadata_choice_all": "所有艺术家",
     "settings_metadata_choice_opened": "我打开的艺术家",
     "settings_metadata_off": "已关闭——艺术家将显示占位图标，不使用网络",
-    "settings_metadata_on": "从 MusicBrainz 下载艺术家照片、简介和流派信息（仅限 Wi-Fi）",
+    "settings_metadata_on": "从 Wikipedia 下载艺术家照片、简介和流派信息（仅限 Wi-Fi）",
     "settings_metadata_opened": "打开艺术家时，会在线查找其照片、简介和流派并保存。只会发送艺术家的名字",
     "settings_music_folders": "音乐文件夹",
     "settings_navigation_tabs": "导航标签",
@@ -1238,5 +1241,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 65
+  "version": 67
 }

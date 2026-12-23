@@ -13,6 +13,9 @@
     "albums_count": "%1$d Alben",
     "albums_none": "Keine Alben gefunden",
     "artist_all_songs_by": "Alle Titel von „%1$s“",
+    "artist_info_asking": "Interpreteninfos werden geladen…",
+    "artist_info_no_answer": "Infos konnten nicht geladen werden. Zum Wiederholen tippen",
+    "artist_info_nothing": "Online nichts über diesen Interpreten gefunden",
     "artists_count": "%1$d Interpreten",
     "artists_none": "Keine Interpreten gefunden",
     "audio_info_bit_perfect": "Bit-perfect",
@@ -763,7 +766,7 @@
     "settings_metadata_choice_all": "Alle Interpreten",
     "settings_metadata_choice_opened": "Geöffnete Interpreten",
     "settings_metadata_off": "Aus — Interpreten zeigen Platzhaltersymbole, kein Netzwerk wird genutzt",
-    "settings_metadata_on": "Interpretenfotos, Biografien und Genres von MusicBrainz laden (nur WLAN)",
+    "settings_metadata_on": "Interpretenfotos, Biografien und Genres von Wikipedia laden (nur WLAN)",
     "settings_metadata_opened": "Wenn du einen Interpreten öffnest, werden Foto, Biografie und Genres online gesucht und behalten. Gesendet wird nur der Name",
     "settings_music_folders": "Musikordner",
     "settings_navigation_tabs": "Navigationstabs",
@@ -1238,5 +1241,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 75
+  "version": 77
 }

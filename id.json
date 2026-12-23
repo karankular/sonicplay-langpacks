@@ -13,6 +13,9 @@
     "albums_count": "%1$d album",
     "albums_none": "Album tidak ditemukan",
     "artist_all_songs_by": "Semua lagu dari “%1$s”",
+    "artist_info_asking": "Mengambil info artis…",
+    "artist_info_no_answer": "Info artis tidak dapat diambil. Ketuk untuk mencoba lagi",
+    "artist_info_nothing": "Tidak ada info online tentang artis ini",
     "artists_count": "%1$d artis",
     "artists_none": "Artis tidak ditemukan",
     "audio_info_bit_perfect": "Bit-perfect",
@@ -763,7 +766,7 @@
     "settings_metadata_choice_all": "Semua artis",
     "settings_metadata_choice_opened": "Artis yang saya buka",
     "settings_metadata_off": "Mati — artis memakai ikon standar, tanpa menggunakan jaringan",
-    "settings_metadata_on": "Unduh foto, biografi & genre artis dari MusicBrainz (hanya Wi-Fi)",
+    "settings_metadata_on": "Unduh foto, biografi & genre artis dari Wikipedia (hanya Wi-Fi)",
     "settings_metadata_opened": "Saat Anda membuka artis, foto, biografi, dan genrenya dicari secara online lalu disimpan. Hanya nama artis yang dikirim",
     "settings_music_folders": "Folder musik",
     "settings_navigation_tabs": "Tab navigasi",
@@ -1238,5 +1241,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 73
+  "version": 75
 }

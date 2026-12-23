@@ -13,6 +13,9 @@
     "albums_count": "%1$d 枚のアルバム",
     "albums_none": "アルバムが見つかりません",
     "artist_all_songs_by": "「%1$s」のすべての曲",
+    "artist_info_asking": "アーティスト情報を取得中…",
+    "artist_info_no_answer": "情報を取得できませんでした。タップして再試行",
+    "artist_info_nothing": "このアーティストの情報はオンラインで見つかりませんでした",
     "artists_count": "%1$d 組のアーティスト",
     "artists_none": "アーティストが見つかりません",
     "audio_info_bit_perfect": "ビットパーフェクト",
@@ -763,7 +766,7 @@
     "settings_metadata_choice_all": "すべてのアーティスト",
     "settings_metadata_choice_opened": "開いたアーティスト",
     "settings_metadata_off": "オフ — アーティストは既定のアイコンのみ。通信は行いません",
-    "settings_metadata_on": "MusicBrainz からアーティスト写真・経歴・ジャンルを取得（Wi-Fi のみ）",
+    "settings_metadata_on": "Wikipedia からアーティスト写真・経歴・ジャンルを取得（Wi-Fi のみ）",
     "settings_metadata_opened": "アーティストを開くと、写真・経歴・ジャンルをオンラインで検索して保存します。送信されるのはアーティスト名だけです",
     "settings_music_folders": "音楽フォルダ",
     "settings_navigation_tabs": "ナビゲーションタブ",
@@ -1238,5 +1241,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 74
+  "version": 76
 }

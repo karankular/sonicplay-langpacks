@@ -760,8 +760,11 @@
     "settings_logging_on": "記録中です。問題を再現してから、下のレポートを送信してください",
     "settings_manual_eq_desc": "周波数・ゲイン・Q を自分で設定するバンド",
     "settings_manual_equalizer": "手動イコライザー",
+    "settings_metadata_choice_all": "すべてのアーティスト",
+    "settings_metadata_choice_opened": "開いたアーティスト",
     "settings_metadata_off": "オフ — アーティストは既定のアイコンのみ。通信は行いません",
     "settings_metadata_on": "MusicBrainz からアーティスト写真・経歴・ジャンルを取得（Wi-Fi のみ）",
+    "settings_metadata_opened": "アーティストを開くと、写真・経歴・ジャンルをオンラインで検索して保存します。送信されるのはアーティスト名だけです",
     "settings_music_folders": "音楽フォルダ",
     "settings_navigation_tabs": "ナビゲーションタブ",
     "settings_no_app_available_send_report": "レポートを送信できるアプリがありません",
@@ -1235,5 +1238,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 73
+  "version": 74
 }

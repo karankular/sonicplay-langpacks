@@ -760,8 +760,11 @@
     "settings_logging_on": "Merekam. Reproduksi masalahnya, lalu kirim laporan di bawah",
     "settings_manual_eq_desc": "Pita khusus dengan kontrol frekuensi, gain & Q",
     "settings_manual_equalizer": "Ekualiser Manual",
+    "settings_metadata_choice_all": "Semua artis",
+    "settings_metadata_choice_opened": "Artis yang saya buka",
     "settings_metadata_off": "Mati — artis memakai ikon standar, tanpa menggunakan jaringan",
     "settings_metadata_on": "Unduh foto, biografi & genre artis dari MusicBrainz (hanya Wi-Fi)",
+    "settings_metadata_opened": "Saat Anda membuka artis, foto, biografi, dan genrenya dicari secara online lalu disimpan. Hanya nama artis yang dikirim",
     "settings_music_folders": "Folder musik",
     "settings_navigation_tabs": "Tab navigasi",
     "settings_no_app_available_send_report": "Tidak ada aplikasi untuk mengirim laporan",
@@ -1235,5 +1238,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 72
+  "version": 73
 }

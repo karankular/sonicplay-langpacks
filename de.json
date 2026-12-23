@@ -760,8 +760,11 @@
     "settings_logging_on": "Zeichnet auf. Reproduziere das Problem und sende dann den Bericht unten",
     "settings_manual_eq_desc": "Eigene Bänder mit Frequenz, Verstärkung und Q",
     "settings_manual_equalizer": "Manueller Equalizer",
+    "settings_metadata_choice_all": "Alle Interpreten",
+    "settings_metadata_choice_opened": "Geöffnete Interpreten",
     "settings_metadata_off": "Aus — Interpreten zeigen Platzhaltersymbole, kein Netzwerk wird genutzt",
     "settings_metadata_on": "Interpretenfotos, Biografien und Genres von MusicBrainz laden (nur WLAN)",
+    "settings_metadata_opened": "Wenn du einen Interpreten öffnest, werden Foto, Biografie und Genres online gesucht und behalten. Gesendet wird nur der Name",
     "settings_music_folders": "Musikordner",
     "settings_navigation_tabs": "Navigationstabs",
     "settings_no_app_available_send_report": "Keine App zum Senden des Berichts verfügbar",
@@ -1235,5 +1238,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 74
+  "version": 75
 }

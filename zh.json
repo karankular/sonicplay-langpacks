@@ -760,8 +760,11 @@
     "settings_logging_on": "正在记录。请重现问题，然后在下方发送报告",
     "settings_manual_eq_desc": "自定义频段，可调节频率、增益和 Q 值",
     "settings_manual_equalizer": "手动均衡器",
+    "settings_metadata_choice_all": "所有艺术家",
+    "settings_metadata_choice_opened": "我打开的艺术家",
     "settings_metadata_off": "已关闭——艺术家将显示占位图标，不使用网络",
     "settings_metadata_on": "从 MusicBrainz 下载艺术家照片、简介和流派信息（仅限 Wi-Fi）",
+    "settings_metadata_opened": "打开艺术家时，会在线查找其照片、简介和流派并保存。只会发送艺术家的名字",
     "settings_music_folders": "音乐文件夹",
     "settings_navigation_tabs": "导航标签",
     "settings_no_app_available_send_report": "没有可用于发送报告的应用",
@@ -1235,5 +1238,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 64
+  "version": 65
 }

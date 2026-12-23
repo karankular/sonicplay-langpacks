@@ -760,8 +760,11 @@
     "settings_logging_on": "Enregistrement en cours. Reproduisez le problème, puis envoyez le rapport ci-dessous",
     "settings_manual_eq_desc": "Bandes personnalisées avec fréquence, gain et Q",
     "settings_manual_equalizer": "Égaliseur manuel",
+    "settings_metadata_choice_all": "Tous les artistes",
+    "settings_metadata_choice_opened": "Artistes que j’ouvre",
     "settings_metadata_off": "Désactivé — les artistes affichent une icône générique, aucun réseau utilisé",
     "settings_metadata_on": "Télécharger photos, biographies et genres des artistes depuis MusicBrainz (Wi-Fi uniquement)",
+    "settings_metadata_opened": "Quand vous ouvrez un artiste, sa photo, sa bio et ses genres sont cherchés en ligne et conservés. Seul le nom de l’artiste est envoyé",
     "settings_music_folders": "Dossiers de musique",
     "settings_navigation_tabs": "Onglets de navigation",
     "settings_no_app_available_send_report": "Aucune application disponible pour envoyer le rapport",
@@ -1235,5 +1238,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 74
+  "version": 75
 }

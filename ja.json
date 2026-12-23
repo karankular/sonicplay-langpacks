@@ -555,6 +555,7 @@
     "servers_hide_duplicates_desc": "同じ曲を一度だけ表示します。このスマートフォンの曲が優先され、次にサーバーの曲です。",
     "servers_hide_password": "パスワードを隠す",
     "servers_home_hint": "PCやNASの音楽を再生",
+    "servers_in_use": "使用中",
     "servers_keep_listening": "そのまま聴き続けられます。",
     "servers_locked": "ロック中",
     "servers_media_server": "メディアサーバー",
@@ -586,6 +587,7 @@
     "servers_problem_vpn": "VPNがローカルネットワークを遮断しています。",
     "servers_problem_wrong": "ユーザー名またはパスワードが違います。",
     "servers_remove": "サーバーを削除",
+    "servers_remove_body": "このサーバーの曲がライブラリ、プレイリスト、お気に入りから外れます。サーバー側は変わりません。",
     "servers_remove_title": "%1$s を削除しますか？",
     "servers_save_anyway": "このまま保存",
     "servers_search_again": "再検索",
@@ -607,7 +609,7 @@
     "servers_songs_in_library_one": "ライブラリに %1$d 曲",
     "servers_songs_in_library_other": "ライブラリに %1$d 曲",
     "servers_take_out": "ライブラリから外す",
-    "servers_take_out_body": "このサーバーの曲がライブラリ、プレイリスト、お気に入りから外れます。サーバー側は変わりません。",
+    "servers_take_out_body": "このサーバーの曲がライブラリから外れます。プレイリストとお気に入りの曲はそのまま残り、サーバーから再生できます。",
     "servers_take_out_title": "ライブラリから外しますか？",
     "servers_title": "サーバー",
     "servers_trial_before": "サーバー追加後 %1$d 日間無料",
@@ -1160,5 +1162,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 70
+  "version": 71
 }

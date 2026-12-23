@@ -555,6 +555,7 @@
     "servers_hide_duplicates_desc": "हर गाना एक ही बार दिखाएँ। पहले इस फ़ोन वाला, फिर सर्वर वाला।",
     "servers_hide_password": "पासवर्ड छिपाएँ",
     "servers_home_hint": "अपने PC या NAS से संगीत चलाएँ",
+    "servers_in_use": "उपयोग में",
     "servers_keep_listening": "आप सुनना जारी रख सकते हैं।",
     "servers_locked": "लॉक है",
     "servers_media_server": "मीडिया सर्वर",
@@ -586,6 +587,7 @@
     "servers_problem_vpn": "VPN स्थानीय नेटवर्क को रोक रहा है।",
     "servers_problem_wrong": "उपयोगकर्ता नाम या पासवर्ड सही नहीं है।",
     "servers_remove": "सर्वर हटाएँ",
+    "servers_remove_body": "इसके गाने लाइब्रेरी, प्लेलिस्ट और पसंदीदा से हट जाएँगे। सर्वर पर कुछ नहीं बदलेगा।",
     "servers_remove_title": "%1$s हटाएँ?",
     "servers_save_anyway": "फिर भी सहेजें",
     "servers_search_again": "फिर से खोजें",
@@ -607,7 +609,7 @@
     "servers_songs_in_library_one": "आपकी लाइब्रेरी में %1$d गाना",
     "servers_songs_in_library_other": "आपकी लाइब्रेरी में %1$d गाने",
     "servers_take_out": "लाइब्रेरी से निकालें",
-    "servers_take_out_body": "इसके गाने लाइब्रेरी, प्लेलिस्ट और पसंदीदा से हट जाएँगे। सर्वर पर कुछ नहीं बदलेगा।",
+    "servers_take_out_body": "इसके गाने लाइब्रेरी से हट जाएँगे। आपकी प्लेलिस्ट और पसंदीदा के गाने वहीं रहेंगे और सर्वर से चलते रहेंगे।",
     "servers_take_out_title": "लाइब्रेरी से निकालें?",
     "servers_title": "सर्वर",
     "servers_trial_before": "सर्वर जोड़ने के बाद %1$d दिन मुफ़्त",
@@ -1160,5 +1162,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 70
+  "version": 71
 }

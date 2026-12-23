@@ -555,6 +555,7 @@
     "servers_hide_duplicates_desc": "每首歌曲只显示一次。优先显示本手机上的，其次是服务器上的。",
     "servers_hide_password": "隐藏密码",
     "servers_home_hint": "播放电脑或 NAS 上的音乐",
+    "servers_in_use": "使用中",
     "servers_keep_listening": "您可以继续收听。",
     "servers_locked": "已锁定",
     "servers_media_server": "媒体服务器",
@@ -586,6 +587,7 @@
     "servers_problem_vpn": "VPN 正在阻止本地网络。",
     "servers_problem_wrong": "用户名或密码不正确。",
     "servers_remove": "移除服务器",
+    "servers_remove_body": "其歌曲将从音乐库、播放列表和收藏中移除。服务器上不会有任何更改。",
     "servers_remove_title": "移除 %1$s？",
     "servers_save_anyway": "仍然保存",
     "servers_search_again": "重新搜索",
@@ -607,7 +609,7 @@
     "servers_songs_in_library_one": "您的音乐库中有 %1$d 首歌曲",
     "servers_songs_in_library_other": "您的音乐库中有 %1$d 首歌曲",
     "servers_take_out": "从音乐库中移出",
-    "servers_take_out_body": "其歌曲将从音乐库、播放列表和收藏中移除。服务器上不会有任何更改。",
+    "servers_take_out_body": "其歌曲将从音乐库中移除。播放列表和收藏中的歌曲会保留，并仍可从服务器播放。",
     "servers_take_out_title": "从音乐库中移出？",
     "servers_title": "服务器",
     "servers_trial_before": "添加服务器后免费使用 %1$d 天",
@@ -1160,5 +1162,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 61
+  "version": 62
 }

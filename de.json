@@ -555,6 +555,7 @@
     "servers_hide_duplicates_desc": "Jeden Titel nur einmal anzeigen. Zuerst den auf diesem Telefon, dann den auf einem Server.",
     "servers_hide_password": "Passwort verbergen",
     "servers_home_hint": "Musik vom PC oder NAS abspielen",
+    "servers_in_use": "In Verwendung",
     "servers_keep_listening": "Du kannst weiterhören.",
     "servers_locked": "Gesperrt",
     "servers_media_server": "Medienserver",
@@ -586,6 +587,7 @@
     "servers_problem_vpn": "Ein VPN blockiert das lokale Netzwerk.",
     "servers_problem_wrong": "Benutzername oder Passwort ist falsch.",
     "servers_remove": "Server entfernen",
+    "servers_remove_body": "Die Titel verschwinden aus Bibliothek, Playlists und Favoriten. Auf dem Server ändert sich nichts.",
     "servers_remove_title": "%1$s entfernen?",
     "servers_save_anyway": "Trotzdem speichern",
     "servers_search_again": "Erneut suchen",
@@ -607,7 +609,7 @@
     "servers_songs_in_library_one": "%1$d Titel in deiner Bibliothek",
     "servers_songs_in_library_other": "%1$d Titel in deiner Bibliothek",
     "servers_take_out": "Aus Bibliothek entfernen",
-    "servers_take_out_body": "Die Titel verschwinden aus Bibliothek, Playlists und Favoriten. Auf dem Server ändert sich nichts.",
+    "servers_take_out_body": "Die Titel verschwinden aus der Bibliothek. Die in deinen Playlists und Favoriten bleiben dort und werden weiter vom Server abgespielt.",
     "servers_take_out_title": "Aus Bibliothek entfernen?",
     "servers_title": "Server",
     "servers_trial_before": "%1$d Tage kostenlos, nachdem du einen Server hinzugefügt hast",
@@ -1160,5 +1162,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 71
+  "version": 72
 }

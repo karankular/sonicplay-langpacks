@@ -555,6 +555,7 @@
     "servers_hide_duplicates_desc": "Afficher chaque morceau une seule fois. Celui du téléphone d'abord, puis celui d'un serveur.",
     "servers_hide_password": "Masquer le mot de passe",
     "servers_home_hint": "Écoutez la musique de votre PC ou NAS",
+    "servers_in_use": "Actif",
     "servers_keep_listening": "Vous pouvez continuer à écouter.",
     "servers_locked": "Verrouillé",
     "servers_media_server": "Serveur multimédia",
@@ -586,6 +587,7 @@
     "servers_problem_vpn": "Un VPN bloque le réseau local.",
     "servers_problem_wrong": "Nom d'utilisateur ou mot de passe incorrect.",
     "servers_remove": "Supprimer le serveur",
+    "servers_remove_body": "Ses titres quittent votre bibliothèque, vos playlists et vos favoris. Rien ne change sur le serveur.",
     "servers_remove_title": "Supprimer %1$s ?",
     "servers_save_anyway": "Enregistrer quand même",
     "servers_search_again": "Rechercher à nouveau",
@@ -607,7 +609,7 @@
     "servers_songs_in_library_one": "%1$d titre dans votre bibliothèque",
     "servers_songs_in_library_other": "%1$d titres dans votre bibliothèque",
     "servers_take_out": "Retirer de la bibliothèque",
-    "servers_take_out_body": "Ses titres quittent votre bibliothèque, vos playlists et vos favoris. Rien ne change sur le serveur.",
+    "servers_take_out_body": "Ses titres quittent votre bibliothèque. Ceux de vos playlists et favoris y restent et sont toujours lus depuis le serveur.",
     "servers_take_out_title": "Retirer de la bibliothèque ?",
     "servers_title": "Serveurs",
     "servers_trial_before": "Gratuit pendant %1$d jours après l'ajout d'un serveur",
@@ -1160,5 +1162,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 71
+  "version": 72
 }

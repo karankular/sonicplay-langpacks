@@ -555,6 +555,7 @@
     "servers_hide_duplicates_desc": "Mostrar cada canción una sola vez. Primero la de este teléfono y después la de un servidor.",
     "servers_hide_password": "Ocultar contraseña",
     "servers_home_hint": "Reproduce música de tu PC o NAS",
+    "servers_in_use": "En uso",
     "servers_keep_listening": "Puedes seguir escuchando.",
     "servers_locked": "Bloqueado",
     "servers_media_server": "Servidor multimedia",
@@ -586,6 +587,7 @@
     "servers_problem_vpn": "Una VPN bloquea la red local.",
     "servers_problem_wrong": "El usuario o la contraseña no son correctos.",
     "servers_remove": "Quitar servidor",
+    "servers_remove_body": "Sus canciones salen de tu biblioteca, listas y favoritos. Nada cambia en el servidor.",
     "servers_remove_title": "¿Quitar %1$s?",
     "servers_save_anyway": "Guardar de todos modos",
     "servers_search_again": "Buscar de nuevo",
@@ -607,7 +609,7 @@
     "servers_songs_in_library_one": "%1$d canción en tu biblioteca",
     "servers_songs_in_library_other": "%1$d canciones en tu biblioteca",
     "servers_take_out": "Quitar de la biblioteca",
-    "servers_take_out_body": "Sus canciones salen de tu biblioteca, listas y favoritos. Nada cambia en el servidor.",
+    "servers_take_out_body": "Sus canciones salen de tu biblioteca. Las que están en tus listas y favoritos siguen ahí y se reproducen desde el servidor.",
     "servers_take_out_title": "¿Quitar de la biblioteca?",
     "servers_title": "Servidores",
     "servers_trial_before": "Gratis durante %1$d días después de añadir un servidor",
@@ -1160,5 +1162,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 69
+  "version": 70
 }

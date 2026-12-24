@@ -555,7 +555,7 @@
     "servers_found": "आपके Wi-Fi पर मिले",
     "servers_hidden_count": "%1$d छिपे हुए",
     "servers_hide_duplicates": "डुप्लिकेट छिपाएँ",
-    "servers_hide_duplicates_desc": "हर गाना एक ही बार दिखाएँ। पहले इस फ़ोन वाला, फिर सर्वर वाला।",
+    "servers_hide_duplicates_desc": "हर गाना एक ही बार दिखाएँ, चाहे वह कितनी भी बार मौजूद हो। पहले इस फ़ोन वाला, फिर सर्वर वाला। कुछ भी मिटाया नहीं जाता।",
     "servers_hide_password": "पासवर्ड छिपाएँ",
     "servers_home_hint": "अपने PC या NAS से संगीत चलाएँ",
     "servers_in_use": "उपयोग में",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 77
+  "version": 78
 }

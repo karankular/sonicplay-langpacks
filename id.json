@@ -555,7 +555,7 @@
     "servers_found": "Ditemukan di Wi-Fi Anda",
     "servers_hidden_count": "%1$d disembunyikan",
     "servers_hide_duplicates": "Sembunyikan duplikat",
-    "servers_hide_duplicates_desc": "Tampilkan setiap lagu sekali saja. Yang ada di ponsel ini lebih dulu, lalu yang ada di server.",
+    "servers_hide_duplicates_desc": "Tampilkan setiap lagu sekali saja, meskipun ada beberapa salinan. Yang ada di ponsel ini lebih dulu, lalu yang ada di server. Tidak ada yang dihapus.",
     "servers_hide_password": "Sembunyikan kata sandi",
     "servers_home_hint": "Putar musik dari PC atau NAS Anda",
     "servers_in_use": "Sedang dipakai",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 76
+  "version": 77
 }

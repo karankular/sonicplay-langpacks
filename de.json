@@ -555,7 +555,7 @@
     "servers_found": "In deinem WLAN gefunden",
     "servers_hidden_count": "%1$d ausgeblendet",
     "servers_hide_duplicates": "Duplikate ausblenden",
-    "servers_hide_duplicates_desc": "Jeden Titel nur einmal anzeigen. Zuerst den auf diesem Telefon, dann den auf einem Server.",
+    "servers_hide_duplicates_desc": "Jeden Titel nur einmal anzeigen, egal wie oft er vorhanden ist. Zuerst den auf diesem Telefon, dann den auf einem Server. Es wird nichts gelöscht.",
     "servers_hide_password": "Passwort verbergen",
     "servers_home_hint": "Musik vom PC oder NAS abspielen",
     "servers_in_use": "In Verwendung",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 78
+  "version": 79
 }

@@ -555,7 +555,7 @@
     "servers_found": "Trouvés sur votre Wi-Fi",
     "servers_hidden_count": "%1$d masqués",
     "servers_hide_duplicates": "Masquer les doublons",
-    "servers_hide_duplicates_desc": "Afficher chaque morceau une seule fois. Celui du téléphone d'abord, puis celui d'un serveur.",
+    "servers_hide_duplicates_desc": "Afficher chaque morceau une seule fois, même s'il est présent plusieurs fois. Celui du téléphone d'abord, puis celui d'un serveur. Rien n'est supprimé.",
     "servers_hide_password": "Masquer le mot de passe",
     "servers_home_hint": "Écoutez la musique de votre PC ou NAS",
     "servers_in_use": "Actif",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 78
+  "version": 79
 }

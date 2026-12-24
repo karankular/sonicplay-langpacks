@@ -555,7 +555,7 @@
     "servers_found": "在您的 Wi-Fi 上找到",
     "servers_hidden_count": "已隐藏 %1$d 首",
     "servers_hide_duplicates": "隐藏重复歌曲",
-    "servers_hide_duplicates_desc": "每首歌曲只显示一次。优先显示本手机上的，其次是服务器上的。",
+    "servers_hide_duplicates_desc": "即使有多个副本，每首歌曲也只显示一次。优先显示本手机上的，其次是服务器上的。不会删除任何内容。",
     "servers_hide_password": "隐藏密码",
     "servers_home_hint": "播放电脑或 NAS 上的音乐",
     "servers_in_use": "使用中",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 68
+  "version": 69
 }

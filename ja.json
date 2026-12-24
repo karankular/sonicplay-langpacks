@@ -555,7 +555,7 @@
     "servers_found": "Wi-Fi上で見つかったもの",
     "servers_hidden_count": "%1$d 曲を非表示中",
     "servers_hide_duplicates": "重複を非表示",
-    "servers_hide_duplicates_desc": "同じ曲を一度だけ表示します。このスマートフォンの曲が優先され、次にサーバーの曲です。",
+    "servers_hide_duplicates_desc": "同じ曲が複数あっても一度だけ表示します。このスマートフォンの曲が優先され、次にサーバーの曲です。何も削除されません。",
     "servers_hide_password": "パスワードを隠す",
     "servers_home_hint": "PCやNASの音楽を再生",
     "servers_in_use": "使用中",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 77
+  "version": 78
 }

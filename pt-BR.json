@@ -555,7 +555,7 @@
     "servers_found": "Encontrados no seu Wi-Fi",
     "servers_hidden_count": "%1$d ocultas",
     "servers_hide_duplicates": "Ocultar duplicadas",
-    "servers_hide_duplicates_desc": "Mostrar cada música uma só vez. Primeiro a deste telefone, depois a de um servidor.",
+    "servers_hide_duplicates_desc": "Mostrar cada música uma só vez, mesmo que haja cópias. Primeiro a deste telefone, depois a de um servidor. Nada é apagado.",
     "servers_hide_password": "Ocultar senha",
     "servers_home_hint": "Toque músicas do seu PC ou NAS",
     "servers_in_use": "Em uso",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 76
+  "version": 77
 }

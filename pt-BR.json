@@ -784,7 +784,7 @@
     "settings_pcm_to_dsd_restores_bit_perfect": "O Bit-Perfect está desligado durante a conversão. Escolha Desligado para ligá-lo de novo.",
     "settings_peq_desc": "Correção de fones e assinatura sonora",
     "settings_per_track_volume_normalization_embedded": "Normalização de volume por faixa a partir das tags incorporadas",
-    "settings_play_next_shortcut": "Atalho Tocar em seguida",
+    "settings_play_next_shortcut": "Botões de reprodução rápida",
     "settings_preamp": "Pré-amplificação",
     "settings_public_access_desc": "Compartilhe sua biblioteca de músicas com qualquer pessoa na internet por um link seguro. Usa um túnel SSH reverso — sem redirecionamento de portas nem configuração de roteador.",
     "settings_public_access_disabled": "Desligado por segurança. Este recurso publicava toda a sua biblioteca na internet por meio de um relé de terceiros, protegida apenas por um token dentro do link — e links ficam registrados, são compartilhados e permanecem no histórico do navegador. O compartilhamento no seu próprio Wi-Fi (Servidor de biblioteca, acima) não é afetado.",
@@ -853,7 +853,7 @@
     "settings_share_radio_link": "Compartilhar o link da rádio",
     "settings_share_remote_url": "Compartilhar a URL do Remote",
     "settings_share_sync_link": "Compartilhar o link de sincronização",
-    "settings_show_one_tap_play_next": "Mostra um ícone “Tocar em seguida” de um toque nas músicas",
+    "settings_show_one_tap_play_next": "Mostra os botões Tocar e Tocar em seguida em músicas, álbuns e playlists",
     "settings_songs": "Músicas",
     "settings_spatial_audio": "Áudio espacial",
     "settings_speed_desc": "Mostra um controle de velocidade na tela de reprodução: de 0,5× a 2×, mudando o tom ou não.",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 75
+  "version": 76
 }

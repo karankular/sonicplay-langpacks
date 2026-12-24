@@ -784,7 +784,7 @@
     "settings_pcm_to_dsd_restores_bit_perfect": "Bit-Perfect está desactivado mientras se convierte. Elige Desactivado para volver a activarlo.",
     "settings_peq_desc": "Corrección de auriculares y firma sonora",
     "settings_per_track_volume_normalization_embedded": "Normalización de volumen por pista a partir de las etiquetas incrustadas",
-    "settings_play_next_shortcut": "Acceso directo Reproducir a continuación",
+    "settings_play_next_shortcut": "Botones de reproducción rápida",
     "settings_preamp": "Preamplificación",
     "settings_public_access_desc": "Comparte tu biblioteca musical con cualquiera en internet mediante un enlace seguro. Usa un túnel SSH inverso: sin abrir puertos ni configurar el router.",
     "settings_public_access_disabled": "Desactivado por seguridad. Esta función publicaba toda tu biblioteca en internet a través de un relé de terceros, protegida solo por un token dentro del enlace, y los enlaces se registran, se comparten y quedan en el historial del navegador. Compartir en tu propia red wifi (Servidor de biblioteca, arriba) no se ve afectado.",
@@ -853,7 +853,7 @@
     "settings_share_radio_link": "Compartir el enlace de la radio",
     "settings_share_remote_url": "Compartir la URL de Remote",
     "settings_share_sync_link": "Compartir el enlace de sincronización",
-    "settings_show_one_tap_play_next": "Muestra un icono «Reproducir a continuación» de un toque en las canciones",
+    "settings_show_one_tap_play_next": "Muestra los botones Reproducir y Reproducir a continuación en canciones, álbumes y listas",
     "settings_songs": "Canciones",
     "settings_spatial_audio": "Audio espacial",
     "settings_speed_desc": "Muestra un control de velocidad en la pantalla de reproducción: de 0,5× a 2×, cambiando el tono o no.",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 75
+  "version": 76
 }

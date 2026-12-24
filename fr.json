@@ -784,7 +784,7 @@
     "settings_pcm_to_dsd_restores_bit_perfect": "Bit-Perfect est désactivé pendant la conversion. Choisissez Désactivé pour le réactiver.",
     "settings_peq_desc": "Correction du casque et signature sonore",
     "settings_per_track_volume_normalization_embedded": "Normalisation du volume par titre à partir des tags intégrés",
-    "settings_play_next_shortcut": "Raccourci Lire ensuite",
+    "settings_play_next_shortcut": "Boutons de lecture rapide",
     "settings_preamp": "Préampli",
     "settings_public_access_desc": "Partagez votre bibliothèque musicale avec n'importe qui sur Internet via un lien sécurisé. Utilise un tunnel SSH inverse — aucune redirection de port ni configuration du routeur.",
     "settings_public_access_disabled": "Désactivé pour des raisons de sécurité. Cette fonction publiait toute votre bibliothèque sur Internet via un relais tiers, protégée uniquement par un jeton contenu dans le lien — or les liens sont journalisés, partagés et conservés dans l'historique du navigateur. Le partage sur votre propre Wi-Fi (serveur de bibliothèque, ci-dessus) n'est pas concerné.",
@@ -853,7 +853,7 @@
     "settings_share_radio_link": "Partager le lien radio",
     "settings_share_remote_url": "Partager l'URL Remote",
     "settings_share_sync_link": "Partager le lien de synchronisation",
-    "settings_show_one_tap_play_next": "Affiche une icône « Lire ensuite » en un touché sur les titres",
+    "settings_show_one_tap_play_next": "Affiche les boutons Lire et Lire ensuite sur les titres, albums et playlists",
     "settings_songs": "Titres",
     "settings_spatial_audio": "Audio spatial",
     "settings_speed_desc": "Affiche un réglage de vitesse sur l’écran de lecture : de 0,5× à 2×, avec ou sans changement de hauteur.",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 77
+  "version": 78
 }

@@ -784,7 +784,7 @@
     "settings_pcm_to_dsd_restores_bit_perfect": "Bit-Perfect mati selama konversi. Pilih Mati untuk menyalakannya lagi.",
     "settings_peq_desc": "Koreksi headphone & signature suara",
     "settings_per_track_volume_normalization_embedded": "Normalisasi volume per lagu dari tag tertanam",
-    "settings_play_next_shortcut": "Pintasan Putar berikutnya",
+    "settings_play_next_shortcut": "Tombol putar cepat",
     "settings_preamp": "Preamp",
     "settings_public_access_desc": "Bagikan pustaka musik Anda ke siapa pun di internet lewat tautan aman. Menggunakan terowongan SSH terbalik — tanpa penerusan porta atau pengaturan router.",
     "settings_public_access_disabled": "Dimatikan demi keamanan. Fitur ini menerbitkan seluruh pustaka Anda ke internet publik lewat relai pihak ketiga, hanya dilindungi token di dalam tautan — padahal tautan tercatat di log, dibagikan, dan tersimpan di riwayat peramban. Berbagi lewat Wi-Fi Anda sendiri (Server Pustaka, di atas) tidak terpengaruh.",
@@ -853,7 +853,7 @@
     "settings_share_radio_link": "Bagikan Tautan Radio",
     "settings_share_remote_url": "Bagikan URL Remote",
     "settings_share_sync_link": "Bagikan Tautan Sinkronisasi",
-    "settings_show_one_tap_play_next": "Tampilkan ikon “Putar berikutnya” sekali ketuk pada lagu",
+    "settings_show_one_tap_play_next": "Tampilkan tombol Putar dan Putar berikutnya pada lagu, album, dan playlist",
     "settings_songs": "Lagu",
     "settings_spatial_audio": "Audio spasial",
     "settings_speed_desc": "Tampilkan pengatur kecepatan di layar pemutaran: 0,5× hingga 2×, dengan atau tanpa mengubah nada.",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 75
+  "version": 76
 }

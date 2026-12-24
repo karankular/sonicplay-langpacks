@@ -784,7 +784,7 @@
     "settings_pcm_to_dsd_restores_bit_perfect": "Bit-Perfect ist während der Umwandlung aus. Wähle Aus, um es wieder einzuschalten.",
     "settings_peq_desc": "Kopfhörerkorrektur & Klangsignatur",
     "settings_per_track_volume_normalization_embedded": "Lautstärkeanpassung pro Titel anhand eingebetteter Tags",
-    "settings_play_next_shortcut": "Verknüpfung „Als Nächstes“",
+    "settings_play_next_shortcut": "Schnelltasten zum Abspielen",
     "settings_preamp": "Vorverstärkung",
     "settings_public_access_desc": "Teile deine Mediathek über einen sicheren Link mit jedem im Internet. Nutzt einen umgekehrten SSH-Tunnel — keine Portfreigabe, keine Router-Einrichtung nötig.",
     "settings_public_access_disabled": "Aus Sicherheitsgründen abgeschaltet. Diese Funktion veröffentlichte deine gesamte Mediathek über ein Drittanbieter-Relay im offenen Internet, geschützt nur durch ein Token im Link — und Links werden protokolliert, weitergegeben und im Browserverlauf gespeichert. Das Teilen im eigenen WLAN (Mediathek-Server, oben) ist davon nicht betroffen.",
@@ -853,7 +853,7 @@
     "settings_share_radio_link": "Radio-Link teilen",
     "settings_share_remote_url": "Remote-URL teilen",
     "settings_share_sync_link": "Sync-Link teilen",
-    "settings_show_one_tap_play_next": "Zeigt bei Titeln ein Symbol „Als Nächstes“ für einen Tipp",
+    "settings_show_one_tap_play_next": "Zeigt „Abspielen“ und „Als Nächstes“ bei Titeln, Alben und Playlists",
     "settings_songs": "Titel",
     "settings_spatial_audio": "Räumlicher Klang",
     "settings_speed_desc": "Zeigt auf dem Wiedergabebildschirm eine Temporegelung an: 0,5× bis 2×, mit oder ohne Änderung der Tonhöhe.",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 77
+  "version": 78
 }

@@ -784,7 +784,7 @@
     "settings_pcm_to_dsd_restores_bit_perfect": "変換中はBit-Perfectがオフです。オフを選ぶと再びオンになります。",
     "settings_peq_desc": "ヘッドホン補正とサウンドシグネチャー",
     "settings_per_track_volume_normalization_embedded": "埋め込みタグによる曲ごとの音量調整",
-    "settings_play_next_shortcut": "「次に再生」ショートカット",
+    "settings_play_next_shortcut": "クイック再生ボタン",
     "settings_preamp": "プリアンプ",
     "settings_public_access_desc": "安全なリンクで、インターネット上の誰とでも音楽ライブラリを共有できます。リバース SSH トンネルを使うため、ポート開放やルーターの設定は不要です。",
     "settings_public_access_disabled": "安全のため無効にしました。この機能はライブラリ全体を第三者の中継サーバー経由でインターネットに公開し、保護はリンク内のトークンだけでした。リンクはログに残り、共有され、ブラウザの履歴にも保存されます。自宅の Wi-Fi 内での共有（上のライブラリサーバー）は影響を受けません。",
@@ -853,7 +853,7 @@
     "settings_share_radio_link": "ラジオのリンクを共有",
     "settings_share_remote_url": "Remote の URL を共有",
     "settings_share_sync_link": "同期リンクを共有",
-    "settings_show_one_tap_play_next": "曲にワンタップの「次に再生」アイコンを表示します",
+    "settings_show_one_tap_play_next": "曲、アルバム、プレイリストに「再生」と「次に再生」ボタンを表示します",
     "settings_songs": "曲",
     "settings_spatial_audio": "空間オーディオ",
     "settings_speed_desc": "再生画面に速度の調整を表示します。0.5×～2×、音の高さは変えることも保つこともできます。",
@@ -1241,5 +1241,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 76
+  "version": 77
 }

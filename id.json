@@ -181,6 +181,20 @@
     "dup_selected_one": "%1$d lagu dipilih",
     "dup_selected_other": "%1$d lagu dipilih",
     "dup_title": "Lagu Ganda",
+    "eink_desc": "Seluruh aplikasi seperti tinta di atas kertas: sampul tercetak dalam titik-titik, garis tipis, sedikit warna, dan tidak ada yang bergerak. Mode gelap menjadikannya putih di atas hitam.",
+    "eink_ink": "Tinta",
+    "eink_ink_black": "Hitam",
+    "eink_ink_blue": "Biru",
+    "eink_ink_brown": "Cokelat",
+    "eink_ink_desc": "Warna tombol, sakelar, dan apa pun yang dipilih",
+    "eink_ink_green": "Hijau",
+    "eink_ink_ochre": "Oker",
+    "eink_ink_orange": "Oranye",
+    "eink_ink_pink": "Merah muda",
+    "eink_ink_purple": "Ungu",
+    "eink_ink_red": "Merah",
+    "eink_ink_teal": "Hijau kebiruan",
+    "eink_title": "Layar e-ink",
     "eq_add_band": "Tambah pita",
     "eq_band_bypassed": "Dilewati",
     "eq_band_controls": "Kontrol Pita",
@@ -681,6 +695,7 @@
     "settings_choose_what_happens_tap_song": "Pilih apa yang terjadi saat Anda mengetuk lagu di hasil pencarian",
     "settings_choose_which_sections_appear_home": "Pilih bagian mana yang tampil di layar utama dan dalam urutan apa.",
     "settings_color_theme": "Tema warna",
+    "settings_color_theme_eink": "Tidak dipakai selama layar e-ink aktif",
     "settings_connecting": "MENGHUBUNGKAN…",
     "settings_connecting_localhost_run": "Menghubungkan ke localhost.run…",
     "settings_control_sonicplay_another_phone_tablet": "Kendalikan SonicPlay dari ponsel atau tablet lain",
@@ -1241,5 +1256,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 77
+  "version": 79
 }

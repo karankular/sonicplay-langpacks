@@ -181,6 +181,20 @@
     "dup_selected_one": "%1$d morceau sélectionné",
     "dup_selected_other": "%1$d morceaux sélectionnés",
     "dup_title": "Morceaux en double",
+    "eink_desc": "Toute l’appli comme de l’encre sur du papier : pochettes imprimées en points, traits fins, une touche de couleur et rien qui bouge. En mode sombre, blanc sur noir.",
+    "eink_ink": "Encre",
+    "eink_ink_black": "Noir",
+    "eink_ink_blue": "Bleu",
+    "eink_ink_brown": "Brun",
+    "eink_ink_desc": "La couleur des boutons, des interrupteurs et de ce qui est sélectionné",
+    "eink_ink_green": "Vert",
+    "eink_ink_ochre": "Ocre",
+    "eink_ink_orange": "Orange",
+    "eink_ink_pink": "Rose",
+    "eink_ink_purple": "Violet",
+    "eink_ink_red": "Rouge",
+    "eink_ink_teal": "Bleu canard",
+    "eink_title": "Écran à encre électronique",
     "eq_add_band": "Ajouter une bande",
     "eq_band_bypassed": "Contournée",
     "eq_band_controls": "Réglages de la bande",
@@ -681,6 +695,7 @@
     "settings_choose_what_happens_tap_song": "Choisissez ce qui se passe lorsque vous touchez un titre dans les résultats de recherche",
     "settings_choose_which_sections_appear_home": "Choisissez quelles sections apparaissent sur l’écran d’accueil, et dans quel ordre.",
     "settings_color_theme": "Thème de couleur",
+    "settings_color_theme_eink": "Non utilisé tant que l’écran à encre électronique est activé",
     "settings_connecting": "CONNEXION…",
     "settings_connecting_localhost_run": "Connexion à localhost.run…",
     "settings_control_sonicplay_another_phone_tablet": "Contrôlez SonicPlay depuis un autre téléphone ou une tablette",
@@ -1241,5 +1256,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 79
+  "version": 81
 }

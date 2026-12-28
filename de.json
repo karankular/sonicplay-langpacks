@@ -181,6 +181,20 @@
     "dup_selected_one": "%1$d Titel ausgewählt",
     "dup_selected_other": "%1$d Titel ausgewählt",
     "dup_title": "Doppelte Titel",
+    "eink_desc": "Die ganze App wie Tinte auf Papier: Cover aus gedruckten Punkten, feine Linien, etwas Farbe und nichts, was sich bewegt. Im Dunkelmodus Weiß auf Schwarz.",
+    "eink_ink": "Tinte",
+    "eink_ink_black": "Schwarz",
+    "eink_ink_blue": "Blau",
+    "eink_ink_brown": "Braun",
+    "eink_ink_desc": "Die Farbe von Tasten, Schaltern und allem, was ausgewählt ist",
+    "eink_ink_green": "Grün",
+    "eink_ink_ochre": "Ocker",
+    "eink_ink_orange": "Orange",
+    "eink_ink_pink": "Rosa",
+    "eink_ink_purple": "Violett",
+    "eink_ink_red": "Rot",
+    "eink_ink_teal": "Petrol",
+    "eink_title": "E-Ink-Display",
     "eq_add_band": "Band hinzufügen",
     "eq_band_bypassed": "Umgangen",
     "eq_band_controls": "Band-Einstellungen",
@@ -681,6 +695,7 @@
     "settings_choose_what_happens_tap_song": "Lege fest, was passiert, wenn du in den Suchergebnissen auf einen Titel tippst",
     "settings_choose_which_sections_appear_home": "Lege fest, welche Bereiche auf dem Startbildschirm erscheinen und in welcher Reihenfolge.",
     "settings_color_theme": "Farbdesign",
+    "settings_color_theme_eink": "Nicht verwendet, solange das E-Ink-Display an ist",
     "settings_connecting": "VERBINDEN…",
     "settings_connecting_localhost_run": "Verbindung zu localhost.run…",
     "settings_control_sonicplay_another_phone_tablet": "Steuere SonicPlay von einem anderen Telefon oder Tablet aus",
@@ -1241,5 +1256,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 79
+  "version": 81
 }

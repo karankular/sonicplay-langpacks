@@ -181,6 +181,20 @@
     "dup_selected_one": "%1$d canción seleccionada",
     "dup_selected_other": "%1$d canciones seleccionadas",
     "dup_title": "Canciones duplicadas",
+    "eink_desc": "Toda la app como tinta sobre papel: carátulas impresas en puntos, líneas finas, un poco de color y nada que se mueva. En modo oscuro, blanco sobre negro.",
+    "eink_ink": "Tinta",
+    "eink_ink_black": "Negro",
+    "eink_ink_blue": "Azul",
+    "eink_ink_brown": "Marrón",
+    "eink_ink_desc": "El color de los botones, los interruptores y lo que está seleccionado",
+    "eink_ink_green": "Verde",
+    "eink_ink_ochre": "Ocre",
+    "eink_ink_orange": "Naranja",
+    "eink_ink_pink": "Rosa",
+    "eink_ink_purple": "Morado",
+    "eink_ink_red": "Rojo",
+    "eink_ink_teal": "Verde azulado",
+    "eink_title": "Pantalla de tinta electrónica",
     "eq_add_band": "Añadir banda",
     "eq_band_bypassed": "Omitida",
     "eq_band_controls": "Ajustes de la banda",
@@ -681,6 +695,7 @@
     "settings_choose_what_happens_tap_song": "Elige qué ocurre cuando tocas una canción en los resultados de búsqueda",
     "settings_choose_which_sections_appear_home": "Elige qué secciones aparecen en la pantalla de inicio y en qué orden.",
     "settings_color_theme": "Tema de color",
+    "settings_color_theme_eink": "No se usa mientras la pantalla de tinta electrónica esté activada",
     "settings_connecting": "CONECTANDO…",
     "settings_connecting_localhost_run": "Conectando con localhost.run…",
     "settings_control_sonicplay_another_phone_tablet": "Controla SonicPlay desde otro teléfono o tableta",
@@ -1241,5 +1256,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 77
+  "version": 79
 }

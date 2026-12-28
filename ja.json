@@ -181,6 +181,20 @@
     "dup_selected_one": "%1$d 曲を選択中",
     "dup_selected_other": "%1$d 曲を選択中",
     "dup_title": "重複した曲",
+    "eink_desc": "アプリ全体が紙とインクのように。ジャケットは網点で印刷され、細い線と少しの色だけで、動きはありません。ダークモードでは黒地に白になります。",
+    "eink_ink": "インク",
+    "eink_ink_black": "黒",
+    "eink_ink_blue": "青",
+    "eink_ink_brown": "茶",
+    "eink_ink_desc": "ボタン、スイッチ、選択中の項目の色",
+    "eink_ink_green": "緑",
+    "eink_ink_ochre": "黄土色",
+    "eink_ink_orange": "オレンジ",
+    "eink_ink_pink": "ピンク",
+    "eink_ink_purple": "紫",
+    "eink_ink_red": "赤",
+    "eink_ink_teal": "青緑",
+    "eink_title": "電子ペーパー",
     "eq_add_band": "バンドを追加",
     "eq_band_bypassed": "バイパス",
     "eq_band_controls": "バンドの設定",
@@ -681,6 +695,7 @@
     "settings_choose_what_happens_tap_song": "検索結果で曲をタップしたときの動作を選びます",
     "settings_choose_which_sections_appear_home": "ホーム画面に表示するセクションとその順序を選びます。",
     "settings_color_theme": "カラーテーマ",
+    "settings_color_theme_eink": "電子ペーパーがオンの間は使われません",
     "settings_connecting": "接続中…",
     "settings_connecting_localhost_run": "localhost.run に接続中…",
     "settings_control_sonicplay_another_phone_tablet": "別のスマートフォンやタブレットから SonicPlay を操作します",
@@ -1241,5 +1256,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 78
+  "version": 80
 }

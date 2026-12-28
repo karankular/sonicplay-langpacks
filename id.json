@@ -188,12 +188,18 @@
     "eink_ink_brown": "Cokelat",
     "eink_ink_desc": "Warna tombol, sakelar, dan apa pun yang dipilih",
     "eink_ink_green": "Hijau",
-    "eink_ink_ochre": "Oker",
+    "eink_ink_ochre": "Emas",
     "eink_ink_orange": "Oranye",
     "eink_ink_pink": "Merah muda",
     "eink_ink_purple": "Ungu",
     "eink_ink_red": "Merah",
     "eink_ink_teal": "Hijau kebiruan",
+    "eink_paper": "Kertas",
+    "eink_paper_cream": "Krem",
+    "eink_paper_desc": "Tempat semuanya dicetak",
+    "eink_paper_grey": "Abu-abu",
+    "eink_paper_sepia": "Sepia",
+    "eink_paper_white": "Putih",
     "eink_title": "Layar e-ink",
     "eq_add_band": "Tambah pita",
     "eq_band_bypassed": "Dilewati",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 79
+  "version": 80
 }

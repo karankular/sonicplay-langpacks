@@ -188,12 +188,18 @@
     "eink_ink_brown": "Braun",
     "eink_ink_desc": "Die Farbe von Tasten, Schaltern und allem, was ausgewählt ist",
     "eink_ink_green": "Grün",
-    "eink_ink_ochre": "Ocker",
+    "eink_ink_ochre": "Gold",
     "eink_ink_orange": "Orange",
     "eink_ink_pink": "Rosa",
     "eink_ink_purple": "Violett",
     "eink_ink_red": "Rot",
     "eink_ink_teal": "Petrol",
+    "eink_paper": "Papier",
+    "eink_paper_cream": "Creme",
+    "eink_paper_desc": "Worauf alles gedruckt ist",
+    "eink_paper_grey": "Grau",
+    "eink_paper_sepia": "Sepia",
+    "eink_paper_white": "Weiß",
     "eink_title": "E-Ink-Display",
     "eq_add_band": "Band hinzufügen",
     "eq_band_bypassed": "Umgangen",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 81
+  "version": 82
 }

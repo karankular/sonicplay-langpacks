@@ -188,12 +188,18 @@
     "eink_ink_brown": "Marrón",
     "eink_ink_desc": "El color de los botones, los interruptores y lo que está seleccionado",
     "eink_ink_green": "Verde",
-    "eink_ink_ochre": "Ocre",
+    "eink_ink_ochre": "Dorado",
     "eink_ink_orange": "Naranja",
     "eink_ink_pink": "Rosa",
     "eink_ink_purple": "Morado",
     "eink_ink_red": "Rojo",
     "eink_ink_teal": "Verde azulado",
+    "eink_paper": "Papel",
+    "eink_paper_cream": "Crema",
+    "eink_paper_desc": "Sobre qué se imprime todo",
+    "eink_paper_grey": "Gris",
+    "eink_paper_sepia": "Sepia",
+    "eink_paper_white": "Blanco",
     "eink_title": "Pantalla de tinta electrónica",
     "eq_add_band": "Añadir banda",
     "eq_band_bypassed": "Omitida",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 79
+  "version": 80
 }

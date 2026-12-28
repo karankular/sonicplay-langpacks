@@ -188,12 +188,18 @@
     "eink_ink_brown": "Marrom",
     "eink_ink_desc": "A cor dos botões, das chaves e do que está selecionado",
     "eink_ink_green": "Verde",
-    "eink_ink_ochre": "Ocre",
+    "eink_ink_ochre": "Dourado",
     "eink_ink_orange": "Laranja",
     "eink_ink_pink": "Rosa",
     "eink_ink_purple": "Roxo",
     "eink_ink_red": "Vermelho",
     "eink_ink_teal": "Verde-azulado",
+    "eink_paper": "Papel",
+    "eink_paper_cream": "Creme",
+    "eink_paper_desc": "Sobre o que tudo é impresso",
+    "eink_paper_grey": "Cinza",
+    "eink_paper_sepia": "Sépia",
+    "eink_paper_white": "Branco",
     "eink_title": "Tela de tinta eletrônica",
     "eq_add_band": "Adicionar banda",
     "eq_band_bypassed": "Ignorada",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "Sua chave de API esgotou a cota de hoje — ela é reiniciada à meia-noite (horário do Pacífico)"
   },
   "tag": "pt-BR",
-  "version": 79
+  "version": 80
 }

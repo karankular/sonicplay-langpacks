@@ -188,12 +188,18 @@
     "eink_ink_brown": "茶",
     "eink_ink_desc": "ボタン、スイッチ、選択中の項目の色",
     "eink_ink_green": "緑",
-    "eink_ink_ochre": "黄土色",
+    "eink_ink_ochre": "ゴールド",
     "eink_ink_orange": "オレンジ",
     "eink_ink_pink": "ピンク",
     "eink_ink_purple": "紫",
     "eink_ink_red": "赤",
     "eink_ink_teal": "青緑",
+    "eink_paper": "紙",
+    "eink_paper_cream": "クリーム",
+    "eink_paper_desc": "すべてが印刷される紙の色",
+    "eink_paper_grey": "グレー",
+    "eink_paper_sepia": "セピア",
+    "eink_paper_white": "白",
     "eink_title": "電子ペーパー",
     "eq_add_band": "バンドを追加",
     "eq_band_bypassed": "バイパス",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 80
+  "version": 81
 }

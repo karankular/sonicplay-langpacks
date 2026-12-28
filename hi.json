@@ -188,12 +188,18 @@
     "eink_ink_brown": "भूरा",
     "eink_ink_desc": "बटन, स्विच और चुनी हुई चीज़ों का रंग",
     "eink_ink_green": "हरा",
-    "eink_ink_ochre": "गेरुआ",
+    "eink_ink_ochre": "सुनहरा",
     "eink_ink_orange": "नारंगी",
     "eink_ink_pink": "गुलाबी",
     "eink_ink_purple": "बैंगनी",
     "eink_ink_red": "लाल",
     "eink_ink_teal": "फ़िरोज़ी",
+    "eink_paper": "काग़ज़",
+    "eink_paper_cream": "क्रीम",
+    "eink_paper_desc": "जिस पर सब कुछ छपा है",
+    "eink_paper_grey": "स्लेटी",
+    "eink_paper_sepia": "सीपिया",
+    "eink_paper_white": "सफ़ेद",
     "eink_title": "ई-इंक डिस्प्ले",
     "eq_add_band": "बैंड जोड़ें",
     "eq_band_bypassed": "बायपास",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 80
+  "version": 81
 }

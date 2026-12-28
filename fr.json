@@ -188,12 +188,18 @@
     "eink_ink_brown": "Brun",
     "eink_ink_desc": "La couleur des boutons, des interrupteurs et de ce qui est sélectionné",
     "eink_ink_green": "Vert",
-    "eink_ink_ochre": "Ocre",
+    "eink_ink_ochre": "Doré",
     "eink_ink_orange": "Orange",
     "eink_ink_pink": "Rose",
     "eink_ink_purple": "Violet",
     "eink_ink_red": "Rouge",
     "eink_ink_teal": "Bleu canard",
+    "eink_paper": "Papier",
+    "eink_paper_cream": "Crème",
+    "eink_paper_desc": "Ce sur quoi tout est imprimé",
+    "eink_paper_grey": "Gris",
+    "eink_paper_sepia": "Sépia",
+    "eink_paper_white": "Blanc",
     "eink_title": "Écran à encre électronique",
     "eq_add_band": "Ajouter une bande",
     "eq_band_bypassed": "Contournée",
@@ -1256,5 +1262,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 81
+  "version": 82
 }

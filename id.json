@@ -140,9 +140,12 @@
     "dac_sw_desc": "Hanya untuk DAC yang kontrol volumenya sendiri tidak berfungsi. Sebagai gantinya ponsel meredam audionya — selalu bekerja, tapi tidak bit-perfect.",
     "dac_sw_not_needed_hw_on": "Tidak diperlukan selama volume perangkat keras aktif. Keduanya tidak bisa berada di jalur yang sama.",
     "dac_sw_not_needed_main_on": "Tidak diperlukan: pengaturan utama memakai volume perangkat keras. Setel baris di atas ke Mati untuk memakai volume perangkat lunak pada DAC ini.",
+    "dac_take_anyway": "Tetap ambil DAC",
+    "dac_take_anyway_note": "Mengaktifkan “%1$s”. Suara dari aplikasi lain tidak lagi keluar dari DAC. Di beberapa ponsel, USB bisa berhenti berfungsi sampai ponsel dimulai ulang; jika terjadi, nonaktifkan lagi di Pengaturan.",
     "dac_take_back": "Ambil kembali DAC",
     "dac_take_back_action": "Ambil kembali",
     "dac_takes_effect_with_bit_perfect": " Berlaku setelah mode bit-perfect diaktifkan.",
+    "dac_taking": "Mengambil DAC…",
     "dac_unplug_first": "Cabut dulu DAC ini. Pengaturannya sedang dipakai selama terhubung, dan perangkatnya akan langsung ditambahkan lagi begitu tersambung kembali.",
     "dac_usb_id": "USB %1$s",
     "dac_usb_unsupported_body": "Perangkat ini tidak dapat menghubungkan perangkat audio USB, jadi tidak ada yang perlu diatur di sini. Semua hal lain di SonicPlay berfungsi seperti biasa.",
@@ -1241,5 +1244,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 77
+  "version": 83
 }

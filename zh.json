@@ -140,9 +140,12 @@
     "dac_sw_desc": "仅适用于自身音量控制无效的 DAC。手机会转而调节音频电平，此方式始终有效，但并非 Bit-Perfect。",
     "dac_sw_not_needed_hw_on": "硬件音量开启时无需此设置，两者不能同时生效。",
     "dac_sw_not_needed_main_on": "无需设置：主设置已开启硬件音量。请将上方选项设为“关闭”，即可为此 DAC 使用软件音量。",
+    "dac_take_anyway": "仍然占用 DAC",
+    "dac_take_anyway_note": "将开启“%1$s”。其他应用的声音将不再从 DAC 输出。在少数手机上，USB 可能在重启手机前无法使用；如果出现这种情况，请在设置中重新关闭。",
     "dac_take_back": "收回 DAC",
     "dac_take_back_action": "收回",
     "dac_takes_effect_with_bit_perfect": " 开启 Bit-Perfect 后生效。",
+    "dac_taking": "正在占用 DAC…",
     "dac_unplug_first": "请先拔出此 DAC。其设置在连接期间正在使用中，一旦重新连接就会被重新添加。",
     "dac_usb_id": "USB %1$s",
     "dac_usb_unsupported_body": "此设备无法连接 USB 音频设备，因此这里没有可配置的内容。SonicPlay 的其他功能均可正常使用。",
@@ -1241,5 +1244,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 69
+  "version": 75
 }

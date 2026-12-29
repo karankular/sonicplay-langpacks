@@ -140,9 +140,12 @@
     "dac_sw_desc": "Nur für einen DAC, dessen eigene Lautstärkeregelung nichts bewirkt. Stattdessen dämpft das Telefon das Audio — das funktioniert immer, ist aber nicht bit-perfect.",
     "dac_sw_not_needed_hw_on": "Nicht nötig, solange die Hardware-Lautstärke aktiv ist. Beide können nicht gleichzeitig im Signalweg sein.",
     "dac_sw_not_needed_main_on": "Nicht nötig: In der Hauptoption ist die Hardware-Lautstärke aktiv. Stelle die Zeile darüber auf Aus, um für diesen DAC die Software-Lautstärke zu nutzen.",
+    "dac_take_anyway": "DAC trotzdem übernehmen",
+    "dac_take_anyway_note": "Schaltet „%1$s“ ein. Der Ton anderer Apps kommt dann nicht mehr aus dem DAC. Auf wenigen Telefonen kann USB danach bis zu einem Neustart nicht mehr funktionieren; schalte es dann in den Einstellungen wieder aus.",
     "dac_take_back": "DAC zurückholen",
     "dac_take_back_action": "Zurückholen",
     "dac_takes_effect_with_bit_perfect": " Wirkt, sobald der Bit-Perfect-Modus aktiviert ist.",
+    "dac_taking": "DAC wird übernommen…",
     "dac_unplug_first": "Trenne diesen DAC zuerst. Seine Einstellungen sind in Benutzung, solange er verbunden ist, und er würde sofort wieder aufgenommen.",
     "dac_usb_id": "USB %1$s",
     "dac_usb_unsupported_body": "Dieses Gerät kann keine USB-Audiogeräte anschließen, daher gibt es hier nichts einzustellen. Alles andere in SonicPlay funktioniert wie gewohnt.",
@@ -1241,5 +1244,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 79
+  "version": 85
 }

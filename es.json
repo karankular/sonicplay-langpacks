@@ -140,9 +140,12 @@
     "dac_sw_desc": "Solo para un DAC cuyo control de volumen propio no hace nada. En su lugar el teléfono atenúa el audio: siempre funciona, pero no es bit-perfect.",
     "dac_sw_not_needed_hw_on": "No hace falta mientras el volumen por hardware esté activo. Los dos no pueden estar a la vez en la ruta.",
     "dac_sw_not_needed_main_on": "No hace falta: el ajuste principal tiene el volumen por hardware activado. Pon la fila de arriba en Desactivado para usar volumen por software con este DAC.",
+    "dac_take_anyway": "Tomar el DAC de todos modos",
+    "dac_take_anyway_note": "Activa «%1$s». El sonido de otras apps deja entonces de salir por el DAC. En algunos teléfonos, el USB puede dejar de funcionar hasta que reinicies el teléfono; si ocurre, desactívalo en Ajustes.",
     "dac_take_back": "Recuperar el DAC",
     "dac_take_back_action": "Recuperar",
     "dac_takes_effect_with_bit_perfect": " Surte efecto cuando se activa el modo bit-perfect.",
+    "dac_taking": "Tomando el DAC…",
     "dac_unplug_first": "Desconecta primero este DAC. Sus ajustes están en uso mientras esté conectado, y se volvería a añadir en cuanto se reconectara.",
     "dac_usb_id": "USB %1$s",
     "dac_usb_unsupported_body": "Este dispositivo no puede conectar dispositivos de audio USB, así que no hay nada que configurar aquí. Todo lo demás en SonicPlay funciona con normalidad.",
@@ -1241,5 +1244,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 77
+  "version": 83
 }

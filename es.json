@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "No se pudo abrir la página de descarga",
     "settings_couldn_t_open_google_play": "No se pudo abrir Google Play",
     "settings_couldn_t_open_share_sheet": "No se pudo abrir el menú de compartir",
+    "settings_cover_signs": "Iconos en las portadas",
+    "settings_cover_signs_desc": "Muestra la nube, el pin, el número de canciones y el tipo de álbum en las portadas. Si está desactivado, aún puedes fijar un álbum manteniendo pulsada su portada.",
     "settings_crossfade": "Fundido encadenado",
     "settings_crossfade_bit_perfect": "No disponible en modo bit-perfect: desactívalo para fundir las pistas",
     "settings_crossfade_desc": "Superpone suavemente el final de una pista con el principio de la siguiente",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 83
+  "version": 84
 }

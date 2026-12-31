@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "ダウンロードページを開けませんでした",
     "settings_couldn_t_open_google_play": "Google Play を開けませんでした",
     "settings_couldn_t_open_share_sheet": "共有メニューを開けませんでした",
+    "settings_cover_signs": "カバーのアイコン",
+    "settings_cover_signs_desc": "カバーにクラウド、ピン、曲数、アルバムの種類を表示します。オフにしても、カバーを長押しすればアルバムをピン留めできます。",
     "settings_crossfade": "クロスフェード",
     "settings_crossfade_bit_perfect": "ビットパーフェクトでは使えません — オフにすると曲をつなげられます",
     "settings_crossfade_desc": "曲の終わりと次の曲の始まりをなめらかに重ねます",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 84
+  "version": 85
 }

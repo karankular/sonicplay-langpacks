@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "डाउनलोड पेज नहीं खुल सका",
     "settings_couldn_t_open_google_play": "Google Play नहीं खुल सका",
     "settings_couldn_t_open_share_sheet": "शेयर मेन्यू नहीं खुल सका",
+    "settings_cover_signs": "कवर पर आइकन",
+    "settings_cover_signs_desc": "कवर पर क्लाउड, पिन, गानों की संख्या और एल्बम का प्रकार दिखाता है। इसे बंद करने पर भी आप कवर को दबाकर रखने से एल्बम पिन कर सकते हैं।",
     "settings_crossfade": "क्रॉसफ़ेड",
     "settings_crossfade_bit_perfect": "बिट-परफ़ेक्ट मोड में उपलब्ध नहीं — गानों को घुलाने के लिए इसे बंद करें",
     "settings_crossfade_desc": "एक गाने के अंत और अगले की शुरुआत को धीरे-धीरे मिलाता है",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "आपकी API कुंजी का आज का कोटा ख़त्म हो गया — यह पैसिफ़िक समय की आधी रात को रीसेट होता है"
   },
   "tag": "hi",
-  "version": 84
+  "version": 85
 }

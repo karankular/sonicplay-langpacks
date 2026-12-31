@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "Impossible d’ouvrir la page de téléchargement",
     "settings_couldn_t_open_google_play": "Impossible d’ouvrir Google Play",
     "settings_couldn_t_open_share_sheet": "Impossible d’ouvrir le menu de partage",
+    "settings_cover_signs": "Icônes sur les pochettes",
+    "settings_cover_signs_desc": "Affiche le nuage, l'épingle, le nombre de titres et le type d'album sur les pochettes. Si c'est désactivé, vous pouvez toujours épingler un album en appuyant longuement sur sa pochette.",
     "settings_crossfade": "Fondu enchaîné",
     "settings_crossfade_bit_perfect": "Indisponible en mode bit-perfect — désactivez-le pour enchaîner les morceaux",
     "settings_crossfade_desc": "Superpose en douceur la fin d'un morceau et le début du suivant",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "Votre clé API a épuisé son quota du jour — il se réinitialise à minuit (Pacifique)"
   },
   "tag": "fr",
-  "version": 85
+  "version": 86
 }

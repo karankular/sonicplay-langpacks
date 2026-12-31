@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "Tidak dapat membuka halaman unduhan",
     "settings_couldn_t_open_google_play": "Tidak dapat membuka Google Play",
     "settings_couldn_t_open_share_sheet": "Tidak dapat membuka menu berbagi",
+    "settings_cover_signs": "Ikon pada sampul",
+    "settings_cover_signs_desc": "Tampilkan awan, pin, jumlah lagu, dan jenis album pada sampul. Jika dimatikan, Anda tetap dapat menyematkan album dengan menahan sampulnya.",
     "settings_crossfade": "Crossfade",
     "settings_crossfade_bit_perfect": "Tidak tersedia dalam mode bit-perfect — matikan bit-perfect untuk memadukan trek",
     "settings_crossfade_desc": "Menumpangkan akhir satu trek dengan awal trek berikutnya secara halus",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "Kuota harian kunci API Anda habis — kuotanya diatur ulang tengah malam waktu Pasifik"
   },
   "tag": "id",
-  "version": 83
+  "version": 84
 }

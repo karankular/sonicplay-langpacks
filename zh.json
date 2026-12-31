@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "无法打开下载页面",
     "settings_couldn_t_open_google_play": "无法打开 Google Play",
     "settings_couldn_t_open_share_sheet": "无法打开分享面板",
+    "settings_cover_signs": "封面上的图标",
+    "settings_cover_signs_desc": "在封面上显示云朵、图钉、歌曲数量和专辑类型。关闭后，仍可长按封面来置顶专辑。",
     "settings_crossfade": "交叉淡入淡出",
     "settings_crossfade_bit_perfect": "Bit-Perfect 模式下不可用——请关闭 Bit-Perfect 以混合曲目",
     "settings_crossfade_desc": "让一首曲目的结尾与下一首的开头平滑重叠",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 75
+  "version": 76
 }

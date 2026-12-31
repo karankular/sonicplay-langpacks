@@ -696,6 +696,8 @@
     "settings_couldn_t_open_download_page": "Downloadseite konnte nicht geöffnet werden",
     "settings_couldn_t_open_google_play": "Google Play konnte nicht geöffnet werden",
     "settings_couldn_t_open_share_sheet": "Teilen-Menü konnte nicht geöffnet werden",
+    "settings_cover_signs": "Symbole auf Covern",
+    "settings_cover_signs_desc": "Zeigt Wolke, Pin, Titelanzahl und Albumart auf den Covern. Ist das aus, kannst du ein Album weiterhin anheften, indem du sein Cover gedrückt hältst.",
     "settings_crossfade": "Überblendung",
     "settings_crossfade_bit_perfect": "Im Bit-Perfect-Modus nicht verfügbar — schalte ihn aus, um Titel zu überblenden",
     "settings_crossfade_desc": "Blendet das Ende eines Titels sanft in den Anfang des nächsten über",
@@ -1244,5 +1246,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 85
+  "version": 86
 }

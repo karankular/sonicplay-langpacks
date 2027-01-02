@@ -830,6 +830,8 @@
     "settings_per_track_volume_normalization_embedded": "Lautstärkeanpassung pro Titel anhand eingebetteter Tags",
     "settings_play_next_shortcut": "Schnelltasten zum Abspielen",
     "settings_preamp": "Vorverstärkung",
+    "settings_privacy_policy": "Datenschutzerklärung",
+    "settings_privacy_policy_desc": "Was die App sendet, an wen und warum",
     "settings_public_access_desc": "Teile deine Mediathek über einen sicheren Link mit jedem im Internet. Nutzt einen umgekehrten SSH-Tunnel — keine Portfreigabe, keine Router-Einrichtung nötig.",
     "settings_public_access_disabled": "Aus Sicherheitsgründen abgeschaltet. Diese Funktion veröffentlichte deine gesamte Mediathek über ein Drittanbieter-Relay im offenen Internet, geschützt nur durch ein Token im Link — und Links werden protokolliert, weitergegeben und im Browserverlauf gespeichert. Das Teilen im eigenen WLAN (Mediathek-Server, oben) ist davon nicht betroffen.",
     "settings_public_library_access": "Öffentlicher Bibliothekszugriff",
@@ -1285,5 +1287,5 @@
     "youtube_quota": "Dein API-Schlüssel hat das Tageskontingent ausgeschöpft — es wird um Mitternacht (Pacific) zurückgesetzt"
   },
   "tag": "de",
-  "version": 87
+  "version": 88
 }

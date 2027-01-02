@@ -830,6 +830,8 @@
     "settings_per_track_volume_normalization_embedded": "Normalización de volumen por pista a partir de las etiquetas incrustadas",
     "settings_play_next_shortcut": "Botones de reproducción rápida",
     "settings_preamp": "Preamplificación",
+    "settings_privacy_policy": "Política de privacidad",
+    "settings_privacy_policy_desc": "Qué envía la aplicación, a quién y por qué",
     "settings_public_access_desc": "Comparte tu biblioteca musical con cualquiera en internet mediante un enlace seguro. Usa un túnel SSH inverso: sin abrir puertos ni configurar el router.",
     "settings_public_access_disabled": "Desactivado por seguridad. Esta función publicaba toda tu biblioteca en internet a través de un relé de terceros, protegida solo por un token dentro del enlace, y los enlaces se registran, se comparten y quedan en el historial del navegador. Compartir en tu propia red wifi (Servidor de biblioteca, arriba) no se ve afectado.",
     "settings_public_library_access": "Acceso público a la biblioteca",
@@ -1285,5 +1287,5 @@
     "youtube_quota": "Tu clave de API agotó la cuota de hoy: se reinicia a medianoche (hora del Pacífico)"
   },
   "tag": "es",
-  "version": 85
+  "version": 86
 }

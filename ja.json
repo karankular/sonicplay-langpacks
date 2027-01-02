@@ -830,6 +830,8 @@
     "settings_per_track_volume_normalization_embedded": "埋め込みタグによる曲ごとの音量調整",
     "settings_play_next_shortcut": "クイック再生ボタン",
     "settings_preamp": "プリアンプ",
+    "settings_privacy_policy": "プライバシーポリシー",
+    "settings_privacy_policy_desc": "アプリが送信する情報、送信先、その理由",
     "settings_public_access_desc": "安全なリンクで、インターネット上の誰とでも音楽ライブラリを共有できます。リバース SSH トンネルを使うため、ポート開放やルーターの設定は不要です。",
     "settings_public_access_disabled": "安全のため無効にしました。この機能はライブラリ全体を第三者の中継サーバー経由でインターネットに公開し、保護はリンク内のトークンだけでした。リンクはログに残り、共有され、ブラウザの履歴にも保存されます。自宅の Wi-Fi 内での共有（上のライブラリサーバー）は影響を受けません。",
     "settings_public_library_access": "ライブラリの公開アクセス",
@@ -1285,5 +1287,5 @@
     "youtube_quota": "API キーの本日分の割り当てを使い切りました。太平洋時間の午前 0 時にリセットされます"
   },
   "tag": "ja",
-  "version": 86
+  "version": 87
 }

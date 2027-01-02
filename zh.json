@@ -830,6 +830,8 @@
     "settings_per_track_volume_normalization_embedded": "根据内嵌标签对每首曲目进行音量标准化",
     "settings_play_next_shortcut": "快捷播放按钮",
     "settings_preamp": "前置增益",
+    "settings_privacy_policy": "隐私政策",
+    "settings_privacy_policy_desc": "应用发送什么、发给谁以及原因",
     "settings_public_access_desc": "通过安全链接与互联网上的任何人分享您的曲库。使用反向 SSH 隧道——无需端口转发或路由器设置。",
     "settings_public_access_disabled": "出于安全考虑，此功能已关闭。该功能会通过第三方中继将您的整个曲库发布到公共互联网，仅通过链接中的令牌进行保护——而链接可能被记录、转发并保存在浏览器历史记录中。通过您自己的 Wi-Fi 分享（上方的“曲库服务器”）不受影响。",
     "settings_public_library_access": "公开曲库访问",
@@ -1285,5 +1287,5 @@
     "youtube_quota": "您的 API 密钥今日额度已用尽——将于太平洋时间午夜重置"
   },
   "tag": "zh",
-  "version": 77
+  "version": 78
 }
